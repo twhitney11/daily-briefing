@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/New_York",
+  "intro": "Five stories about making connections work: help at home, an AI on the phone, trusted digital identity, cameras bound for Titan and a clearer path outdoors.",
+  "hero": {
+    "path": "assets/2026-11-28/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual paper collage of a small home robot, a telephone and storefront, a digital ID with a shield, camera lenses facing an amber moon, and a mobility scooter on a woodland trail.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery or actual product and spacecraft designs.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Assistive technology",
+      "headline": "A student-built robot listens for the fall nobody sees",
+      "news_date": "2026-11-24",
+      "sentences": [
+        "Three University at Buffalo graduate students have built four working prototypes of Pebble, a wheeled robot designed to recognize possible falls using sound, radar and floor vibrations.",
+        "The team says the robot can ask whether someone needs help and alert a caregiver if they do not respond, while keeping its camera covered unless the user requests it.",
+        "A pilot study with older adults in the Buffalo Niagara region is being prepared, so the announcement describes a developing system rather than established evidence of effectiveness.",
+        "The project explores a useful design question: can assistance follow someone around the home without requiring a wearable or continuous camera monitoring?"
+      ],
+      "sources": [
+        {
+          "label": "University at Buffalo · Pebble prototypes and planned pilot",
+          "url": "https://www.buffalo.edu/ubnow/stories/2026/11/engineering-pebble.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Everyday infrastructure",
+      "headline": "The next interface for an AI agent is the shop’s telephone",
+      "news_date": "2026-11-20",
+      "sentences": [
+        "Google says its Duplex calling technology is now integrated into Tasks in Gemini, extending an AI assistant’s reach to businesses that still coordinate appointments and requests by phone.",
+        "A November 20 technical account describes a shift from narrowly trained calling systems to a Gemini-based system that can interpret free-text tasks and adapt when a business suggests alternatives.",
+        "Google says calls identify themselves as automated, and businesses can decline future calls through their settings or during the conversation.",
+        "The significant engineering challenge is social as well as computational: an agent must handle pauses, background noise and indirect refusals while respecting the person answering."
+      ],
+      "sources": [
+        {
+          "label": "Google Research · Duplex architecture and business controls",
+          "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Digital identity",
+      "headline": "A digital license needs somewhere useful to prove who you are",
+      "news_date": "2026-11-19",
+      "sentences": [
+        "NIST has released a draft implementation report aimed at helping banks, government services and other organizations accept mobile driver’s licenses online.",
+        "Its reference architecture demonstrates identity verification, renewed identity checks for higher-risk interactions such as account recovery, and issuance of a phishing-resistant passkey.",
+        "The approach could replace uploaded photographs of physical IDs with cryptographically protected credentials, but NIST says few online providers currently accept them.",
+        "Comments remain open through December 20, making this a practical integration project still under review, with adoption depending on coordination among issuers, technology suppliers and service providers."
+      ],
+      "sources": [
+        {
+          "label": "NIST · Mobile driver’s license implementation project",
+          "url": "https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Planetary science",
+      "headline": "Dragonfly’s seven science cameras are now aboard the rotorcraft",
+      "news_date": "2026-11-24",
+      "sentences": [
+        "NASA reports that all seven DragonCam science cameras have been installed, tested and integrated into the Dragonfly rotorcraft at Johns Hopkins Applied Physics Laboratory.",
+        "The suite combines landscape views with a microscopic imager for the sampling area, helping scientists connect material collected on Titan with the terrain around it.",
+        "The science cameras join two previously installed navigation cameras, marking a hardware milestone beyond the mission’s earlier flight simulations.",
+        "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034; these are instruments being prepared on Earth, with their eventual observations still years away."
+      ],
+      "sources": [
+        {
+          "label": "NASA · DragonCam installation and science role",
+          "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Outdoor access",
+      "headline": "A new mobility policy widens the route into state lands",
+      "news_date": "2026-11-25",
+      "sentences": [
+        "New York’s Department of Environmental Conservation has finalized Commissioner Policy 81, a framework for people with mobility disabilities to use powered mobility devices on DEC-managed lands beginning January 1, 2027.",
+        "It preserves previously permitted opportunities for cars, trucks and ATVs while expanding consideration of devices such as scooters and e-bikes and additional locations.",
+        "Access remains location- and device-dependent, with public safety and natural-resource protection shaping where particular uses are compatible; an online accommodation-permit process is still being developed.",
+        "The practical change is a clearer route for evaluating access needs across a wider range of equipment, rather than blanket permission for motorized use everywhere."
+      ],
+      "sources": [
+        {
+          "label": "New York DEC · Final mobility-device policy",
+          "url": "https://content.govdelivery.com/accounts/NYSDECPO/bulletins/43423c1"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
