@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "generator": "native image_gen.imagegen",
+  "original": "/workspace/generated_images/exec-445675a9-facc-4c3c-a1b7-6ead62db3965.png",
+  "original_sha256": "5c4af4ceb4ad6f97c90856a43e3db815b9acc4384d7d3231c1df3066fbff675c",
+  "asset": "assets/2026-11-30/hero.webp",
+  "sha256": "c022a6c4cd3c7e1a5db545f5f0bc019dc10588364fc18508a8e41f145fb0abec",
+  "bytes": 279940,
+  "width": 1536,
+  "height": 768
+}

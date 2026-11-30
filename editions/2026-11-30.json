@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/New_York",
+  "intro": "Five stories about seeing what systems miss: local reporting, the gaps between AI skills, a patch’s side effects, sunlight from orbit and a hidden wildlife outbreak.",
+  "hero": {
+    "path": "assets/2026-11-30/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual paper collage of a reporter’s notebook and town, puzzle pieces joined by a bridge, a patched server, golden mountain peaks and a deer among winter trees.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Local journalism",
+      "headline": "Student reporting becomes infrastructure for local news",
+      "news_date": "2026-11-27",
+      "sentences": [
+        "SUNY says its Institute for Local News will receive a $250,000 Press Forward grant as the university system hosts the network’s New York chapter.",
+        "In its first two years, the institute supported 380 student roles and produced 2,500 stories for more than 60 New York news outlets.",
+        "The funding will support work at 15 active campuses, including faculty stipends, journalism events and partnerships with local publications.",
+        "The model gives students professional reporting experience while adding coverage capacity to communities whose newsrooms have shrunk."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Institute for Local News results and grant",
+          "url": "https://www.suny.edu/suny-news/press-releases/11-26/11-27-26/iln.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research",
+      "headline": "Two learned AI skills can work alone—and fail together",
+      "news_date": "2026-11-25",
+      "sentences": [
+        "A new preprint tests whether independently learned soft-prompt skills—small trained inputs to otherwise frozen language models—can reliably combine.",
+        "Across controlled digit and record-editing tasks, mean accuracy for combining skills in one call was at most 7.6%, versus 88.2–100% when two calls supplied extra computation and an explicit intermediate result.",
+        "The authors also found that repairing a combination could weaken a skill’s original performance, suggesting that reusable skill libraries need compatibility and regression checks.",
+        "These are narrow experimental tasks, not a verdict on every AI agent, but they challenge the assumption that separately competent components automatically cooperate."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · Lin and colleagues, research preprint",
+          "url": "https://arxiv.org/abs/2611.34398"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Enterprise IT · Software maintenance",
+      "headline": "A security patch gets a follow-up for the cookies it broke",
+      "news_date": "2026-11-26",
+      "sentences": [
+        "Ubuntu has issued a follow-up Apache HTTP Server update after an earlier security fix prevented cookies from being set during redirects under some circumstances.",
+        "The November 26 notice provides corrected packages for multiple Ubuntu LTS releases, with older releases covered through the listed extended-support offerings.",
+        "For administrators, the practical lesson is that completing a security rollout also requires checking application behavior: a server can be patched yet still mishandle a login or session workflow.",
+        "This notice describes a regression repair, rather than evidence of a newly exploited attack."
+      ],
+      "sources": [
+        {
+          "label": "Ubuntu · USN-9016-2 regression notice",
+          "url": "https://ubuntu.com/security/notices/USN-9016-2"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Earth science",
+      "headline": "An orbital phone photograph catches the mountains’ last light",
+      "news_date": "2026-11-30",
+      "sentences": [
+        "NASA’s November 30 Earth Observatory feature presents a November 13 astronaut photograph of golden Himalayan summits above dark valleys near the Nepal–China border.",
+        "The Expedition 75 crew member used an iPhone 17 Pro Max to record the scene shortly before sunset, when low-angle sunlight still reached the highest peaks.",
+        "The color comes from sunlight taking a longer atmospheric path that scatters more blue light away, while snow makes the remaining warm light especially visible.",
+        "It is a striking example of ordinary camera hardware recording atmospheric physics from an extraordinary vantage point; the published photograph was cropped and enhanced, with lens artifacts removed."
+      ],
+      "sources": [
+        {
+          "label": "NASA Earth Observatory · Photograph and optical explanation",
+          "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Wildlife monitoring",
+      "headline": "A second infected deer sharpens New York’s containment effort",
+      "news_date": "2026-11-25",
+      "sentences": [
+        "New York’s DEC has confirmed a second wild deer with chronic wasting disease, this time an adult male harvested in Sparta within the existing Livingston County containment area.",
+        "The agency is keeping that boundary unchanged while offering free testing in adjacent towns, using hunter-submitted samples to map the outbreak’s extent.",
+        "Its check station is scheduled to move to the Sparta Highway Department on November 30, and a public testing dashboard is expected in early December.",
+        "The detection matters because infected deer can spread the disease while appearing healthy, making surveillance more informative than visible illness alone."
+      ],
+      "sources": [
+        {
+          "label": "New York DEC · Second detection and monitoring response",
+          "url": "https://content.govdelivery.com/accounts/NYSDECPO/bulletins/434288e"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
