@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-01",
+  "timezone": "America/New_York",
+  "intro": "Five stories about what makes progress possible: support beyond tuition, a tougher test of AI forgetting, the networks behind our networks, an unusual stellar explosion and a shared frontier for chip research.",
+  "hero": {
+    "path": "assets/2026-12-01/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual collage of a technical notebook and home, translucent memory archive, shielded network equipment, a star inside an expanding shell, and a silicon wafer lit by a violet beam.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Student support",
+      "headline": "Technical training gets help with the bills beyond tuition",
+      "news_date": "2026-11-30",
+      "sentences": [
+        "SUNY is expanding its Pay It Forward Fund to eligible mechatronics students at SUNY Erie, covering equipment and living costs such as housing, childcare, transportation and groceries.",
+        "Students may borrow up to $15,000 at zero interest, with income-based deferment available on request to graduates earning less than $45,000 annually.",
+        "These are repayable, outcomes-based loans, and repayments help finance later cohorts; the fund can support students both inside and outside SUNY Reconnect.",
+        "The expansion addresses a persistent workforce-training gap: free tuition alone does not pay the everyday costs of staying enrolled."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Fund expansion and loan terms",
+          "url": "https://www.suny.edu/suny-news/press-releases/11-26/11-30-26-2/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research",
+      "headline": "An AI can pass a forgetting test and still reveal the facts",
+      "news_date": "2026-11-30",
+      "sentences": [
+        "Microsoft and University of Massachusetts Amherst researchers compared six machine-unlearning methods, then tested whether targeted facts could still be recovered under different questioning.",
+        "In the controlled Llama-3.2-3B-Instruct study, methods that scored strongly on standard forgetting tests still disclosed targeted information in 72.8–84.3% of adversarial attempts, compared with 87.5% for a model without unlearning.",
+        "The result distinguishes making information harder to elicit from demonstrating that it has been removed.",
+        "For organizations evaluating unlearning claims, the practical implication is to test recovery resistance as well as ordinary benchmark scores; these findings do not establish that every model behaves the same way."
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Research · Unlearning evaluation and limitations",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "The support gateway belongs on the patching checklist, too",
+      "news_date": "2026-11-30",
+      "sentences": [
+        "Canada’s Cyber Centre has flagged vulnerabilities affecting Dell Enterprise SONiC Distribution and Secure Connect Gateway, including its virtual edition.",
+        "The November 30 advisory lists Enterprise SONiC versions before 4.6.1 and gateway versions before 5.36.00.16, and directs administrators to Dell’s product-specific security notices and available updates.",
+        "The defensive takeaway is to include network software and support gateways in patch inventories, alongside user-facing applications.",
+        "The bulletin is an update advisory and does not itself report active exploitation."
+      ],
+      "sources": [
+        {
+          "label": "Canadian Centre for Cyber Security · AV26-1213",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Stellar physics",
+      "headline": "A very faint supernova challenges a familiar stellar rule",
+      "news_date": "2026-11-26",
+      "sentences": [
+        "A newly published Nature Astronomy study examines SN 2024vjm, an exceptionally faint member of the unusual Type Iax supernova family.",
+        "A deep Euclid image taken before the explosion rules out a bright progenitor system, while observations show slowly expanding material that remains denser than in brighter Iax events.",
+        "The authors suggest that density helps explain why these faint explosions fade more slowly than bright ones—the reverse of the familiar relationship for ordinary Type Ia supernovae.",
+        "The result sharpens questions about how white dwarfs explode and whether the faintest events arise through a different route, rather than establishing a single explanation for every supernova."
+      ],
+      "sources": [
+        {
+          "label": "Nature Astronomy · Published study",
+          "url": "https://www.nature.com/articles/s41550-026-03024-z"
+        },
+        {
+          "label": "arXiv · Accessible author manuscript",
+          "url": "https://arxiv.org/abs/2602.09096"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Semiconductor research",
+      "headline": "Albany opens a shared doorway into next-generation chipmaking",
+      "news_date": "2026-11-30",
+      "sentences": [
+        "NY Creates has opened its High Numerical Aperture Extreme Ultraviolet Lithography Center at the Albany NanoTech Complex, according to WAMC’s November 30 reporting.",
+        "The publicly owned center is designed to bring industry researchers, suppliers and academic teams together around advanced chip-patterning technology.",
+        "NY Creates president Dave Anderson said the center could bring roughly 200–400 researchers to the complex.",
+        "The regional significance extends beyond a single machine: shared research infrastructure can connect materials development, engineering and the companies that turn laboratory advances into chips."
+      ],
+      "sources": [
+        {
+          "label": "WAMC · Center opening and research ecosystem",
+          "url": "https://www.wamc.org/news/2026-11-30/ny-creates-unveils-latest-in-chips-manufacturing-efforts"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
