@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "generator": "native image_gen.imagegen",
+  "original": "/workspace/generated_images/exec-8b3e6fda-5c76-4dda-baad-fa2db8b8ae9c.png",
+  "original_sha256": "5d8b2174c84a681a4e4dfed1404ad1562a87d654f88dc60562dc9428dcea44ac",
+  "path": "assets/2026-12-02/hero.webp",
+  "sha256": "fd19a373ef8011eb64e341d31ddbe0d67ddf5cdb80b9d77159c489f37019800a",
+  "bytes": 402692,
+  "width": 1536,
+  "height": 768,
+  "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+}
