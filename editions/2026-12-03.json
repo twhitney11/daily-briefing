@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-03",
+  "timezone": "America/New_York",
+  "intro": "Five stories about preparation that pays off later: civic habits, complete software, adaptable security, a planetary rehearsal and a musical journey home.",
+  "hero": {
+    "path": "assets/2026-12-03/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual winter collage with a campus and ballot box, unfinished puzzle, geometric padlock, Earth and Jupiter, and brass instruments beside a radio.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Civic life",
+      "headline": "Student voting efforts earn recognition beyond Election Day",
+      "news_date": "2026-12-02",
+      "sentences": [
+        "SUNY says 12 of its campuses have earned the ALL IN Campus Democracy Challenge’s Most Engaged Campus distinction for efforts to increase nonpartisan student voting.",
+        "They join more than 270 institutions recognized nationally, while more than 40 SUNY campuses participate in the broader program.",
+        "The announcement also connects the work to a civil-discourse competency added to SUNY general education this fall, treating civic participation as an ongoing part of college life.",
+        "The recognition describes institutional engagement efforts; the release does not provide campus-by-campus turnout results."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Recognition and civic-education context",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-2-26/most-engaged-campus.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Software engineering",
+      "headline": "A passing test suite can conceal unfinished features",
+      "news_date": "2026-11-25",
+      "sentences": [
+        "The NL2Repo-Pro preprint asks coding agents to build 150 software libraries from written specifications, then grades whether each feature passes every test that directly exercises it.",
+        "In the authors’ evaluation, the strongest system passed 87.2% of individual tests but fully satisfied only 61.7% of features, with every feature accepted in just seven libraries.",
+        "That gap illustrates why a reassuring aggregate test score can conceal incomplete functionality when software requirements depend on one another.",
+        "These are results from a specific benchmark, not a universal measure of production reliability; the paper first appeared November 25 and received a link correction December 1."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · NL2Repo-Pro paper and revision history",
+          "url": "https://arxiv.org/abs/2611.38050"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "The next encryption upgrade starts with what buyers purchase today",
+      "news_date": "2026-12-02",
+      "sentences": [
+        "NSA is urging owners, operators and vendors of national security systems to accelerate their transition to post-quantum cryptography after privately disclosed discoveries affecting some current cryptographic systems.",
+        "Its practical warning focuses on firmware signatures and hardware roots of trust, whose algorithms may be difficult or impossible to update after equipment is purchased.",
+        "The agency calls for inventories of cryptographic dependencies, vendor-readiness checks and acquisition requirements aligned with its CNSA 2.0 algorithm suite.",
+        "For technology buyers, the lasting lesson is that future security can depend on present procurement choices; the release does not identify a broken algorithm or demonstrate a practical attack."
+      ],
+      "sources": [
+        {
+          "label": "NSA · Official advisory and acquisition guidance",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Planetary science",
+      "headline": "Europa Clipper’s visit home doubles as a science rehearsal",
+      "news_date": "2026-11-25",
+      "sentences": [
+        "NASA scheduled Europa Clipper’s closest Earth approach for December 3 at 3:14 p.m. Eastern, using the flyby to reshape its trajectory and gain speed for Jupiter.",
+        "The less visible purpose is calibration: all nine science instruments are planned to collect data, with Earth’s familiar conditions helping teams check what their measurements mean.",
+        "The magnetometer’s Earth observations will help anchor later measurements around Jupiter, while ultraviolet observations can be compared with those from Lunar Reconnaissance Orbiter.",
+        "The mission targets arrival at Jupiter in April 2030; this account follows NASA’s published flyby plan and does not claim completion before confirmation."
+      ],
+      "sources": [
+        {
+          "label": "NASA JPL · Flyby schedule and instrument calibration",
+          "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Arts",
+      "headline": "A military band turns its holiday tour into a radio play",
+      "news_date": "2026-12-02",
+      "sentences": [
+        "The 10th Mountain Division Band’s holiday concert series takes the form of a live radio broadcast following a soldier’s journey home, mixing music with a theatrical story.",
+        "The five-stop North Country tour is scheduled to begin December 4 at 7 p.m. at Indian River High School, followed by Fort Drum, Ogdensburg, Watertown and Clayton.",
+        "WWNY reports that admission is free, with no reservations or tickets and seating available first come, first served; the December 6 Fort Drum performance requires installation access.",
+        "The format gives a familiar seasonal concert a local narrative, while the regional route brings the musicians into several communities rather than a single venue."
+      ],
+      "sources": [
+        {
+          "label": "WWNY · Concert details and complete schedule",
+          "url": "https://www.wwnytv.com/2026/12/02/10th-mountain-division-band-perform-free-holiday-concerts-across-north-country/"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
