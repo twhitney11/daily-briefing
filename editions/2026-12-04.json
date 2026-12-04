@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "timezone": "America/New_York",
+  "intro": "Five stories about the systems beneath everyday life: a bridge into college, the cost of privacy, persistent digital access, repairable batteries and a village’s new foundations.",
+  "hero": {
+    "path": "assets/2026-12-04/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual winter landscape with a book bridging school and college, fragmented profile silhouettes, shielded laptops, a pulsing battery and pipes beneath a village.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · College access",
+      "headline": "Potsdam’s next college pathway begins before high school ends",
+      "news_date": "2026-12-01",
+      "sentences": [
+        "SUNY Potsdam and St. Lawrence-Lewis BOCES plan to launch RISE in fall 2027, letting qualified high school seniors take campus courses while remaining enrolled in their home districts.",
+        "Participants would earn high school and transferable college credits, with district-provided transportation and continued access to home-school sports, arts and graduation traditions.",
+        "The design pairs immersion in college life with advising and academic support, making the transition itself part of the learning experience.",
+        "Information sessions are planned for early 2027, while eligibility details, course choices and application procedures are still to come."
+      ],
+      "sources": [
+        {
+          "label": "SUNY Potsdam · RISE announcement",
+          "url": "https://www.potsdam.edu/news/RISE"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Privacy research",
+      "headline": "Public information becomes more revealing when gathering it gets cheap",
+      "news_date": "2026-12-01",
+      "sentences": [
+        "A new preprint studies how AI agents can assemble personal profiles from publicly accessible online sources, using consenting volunteers to evaluate the results.",
+        "The authors report that their agents matched professional investigators on the study’s intrusive-question tasks at one-eighteenth the cost, while volunteers estimated a median of 30 hours of human work for the resulting dossiers.",
+        "The concern is a change in scale: scattered public traces can become more consequential when collecting and connecting them requires far less effort.",
+        "These are findings from a specific research setup and participant evaluations, not proof that every automated profile is accurate."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · AI Agents Enable Mass Profiling",
+          "url": "https://arxiv.org/abs/2612.02638"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "A stolen login can leave an unwanted device behind",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "Huntress reports a device-code phishing campaign that produced 468 rogue device registrations across 326 identities in 305 organizations during November.",
+        "The central problem extends beyond a stolen password: attackers can register a device in Microsoft Entra ID and retain access that a password reset alone may not remove.",
+        "The researchers’ response guidance includes deleting rogue devices, while BleepingComputer’s December 3 report also describes revoking sessions and resetting credentials.",
+        "For IT teams, the incident makes device-registration records part of account recovery, alongside review of which authentication flows the organization actually needs."
+      ],
+      "sources": [
+        {
+          "label": "Huntress · Investigation and defensive guidance",
+          "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
+        },
+        {
+          "label": "BleepingComputer · December 3 reporting",
+          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Science · Energy storage",
+      "headline": "A charging pulse can repair some of a battery’s damage",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "University of Texas at Austin researchers report that carefully timed electrical pulses more than doubled the cycling lifespan of experimental lithium-metal batteries compared with conventional charging in laboratory tests.",
+        "The pulses reshape lithium deposits and help rebuild protective surfaces, tackling degradation through charging control rather than relying only on a new material.",
+        "The work, published in Science Advances with Stony Brook and Brookhaven collaborators, suggests that some electrode damage can be actively repaired during operation.",
+        "Larger-cell testing and integration into battery-management systems are next steps, so this is not yet a charging feature available for everyday phones or cars."
+      ],
+      "sources": [
+        {
+          "label": "UT Austin · December 3 research announcement",
+          "url": "https://news.utexas.edu/2026/12/03/new-charging-method-helps-batteries-heal-themselves-last-longer/"
+        },
+        {
+          "label": "Science Advances · Peer-reviewed study",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aej1428"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Infrastructure",
+      "headline": "North Creek’s development story runs beneath its streets",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "North Creek has completed a new wastewater system after decades of advocacy and five years of planning, financing and construction, with a December 1 ribbon cutting marking the milestone.",
+        "NCPR reports that the hamlet had depended on individual septic tanks and an older sewer system vulnerable to flooding, constraints that made development harder.",
+        "The new lodge at the North Creek Ski Bowl was the first connected building, linking the infrastructure project to efforts to draw Gore Mountain visitors into the hamlet.",
+        "Local leaders expect the system to make housing and business investment easier, although those economic gains remain an ambition rather than a measured result."
+      ],
+      "sources": [
+        {
+          "label": "North Country Public Radio · Completed system and local context",
+          "url": "https://www.northcountrypublicradio.org/news/story/54311/20261203/completion-of-north-creek-sewer-district-signals-incoming-development"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
