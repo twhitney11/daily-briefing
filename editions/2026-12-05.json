@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "timezone": "America/New_York",
+  "intro": "Five stories about connections that matter: campus care, persistent AI-made tools, volunteer lunar tracking, wireless play and a North Country debate over computing infrastructure.",
+  "hero": {
+    "path": "assets/2026-12-05/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual snowy landscape connecting a lantern-lit campus, numerical waves, a lunar tracking dish, a game controller and a rural public meeting.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Campus communities",
+      "headline": "Campus safety honors reach beyond emergency response",
+      "news_date": "2026-12-04",
+      "sentences": [
+        "SUNY’s annual University Police Awards recognize officers and staff at 13 campuses, with separate honors for lifesaving actions, heroism and improvements to departmental operations.",
+        "The professional-service recipients include SUNY Potsdam officer J.R. Collette and a dispatcher at Geneseo, highlighting work beyond the most visible emergency calls.",
+        "Two student scholarships also recognize a Fredonia student pursuing a related career and a Stony Brook student who contributed to campus safety.",
+        "The announcement offers a broader view of campus safety as a shared responsibility among responders, support staff and students."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · December 4 awards announcement",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-4-26/upd-awards.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research",
+      "headline": "An AI detector that can keep working after the AI leaves",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "A new paper presents LLMDP-U, a system that asks a language model to write and validate a small program for finding unusual patterns in a particular time series.",
+        "Once retained, that program calculates anomaly scores without repeatedly calling the language model, leaving an inspectable piece of software behind.",
+        "The authors report better results than their comparison program without an LLM on an offline benchmark, suggesting a way to separate costly model reasoning from routine monitoring.",
+        "The workshop paper’s results concern a specific evaluation setup, so they do not yet establish reliability in live production systems."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · LLMDP-U paper and submission history",
+          "url": "https://arxiv.org/abs/2612.05082"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Distributed tracking",
+      "headline": "Volunteer antennas may help keep lunar missions in view",
+      "news_date": "2026-12-04",
+      "sentences": [
+        "NASA’s new analysis of its Artemis II volunteer tracking campaign finds that 18 participating organizations tracked Orion at least once and 12 did so consistently.",
+        "The volunteers supplied more than 500 hours of accurate tracking data using their own equipment, with some successful antennas measuring only about six meters across.",
+        "The results suggest that universities, companies and amateur radio groups could supplement NASA’s tracking networks as lunar missions multiply.",
+        "This is evidence for a possible future capability, not an operational replacement for NASA’s networks; a similar campaign is not currently planned for Artemis III."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Volunteer tracking results",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Gadgets · Gaming hardware",
+      "headline": "PlayStation’s wireless link moves into a phone controller",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "Sony is expanding PlayStation Link to accessories from outside its own hardware lineup, beginning with the Backbone Neo–PlayStation Edition controller.",
+        "The controller can connect compatible Pulse audio devices directly while a smartphone streams games through PS Remote Play, extending Sony’s low-latency audio ecosystem to another screen.",
+        "Sony lists a $99.99 US price and December 3 shipping start, with remappable rear buttons and full-sized TMR thumbsticks among the controls.",
+        "More licensed accessories are expected in coming months, making compatibility across devices a central part of the announcement rather than merely a new controller shape."
+      ],
+      "sources": [
+        {
+          "label": "PlayStation Blog · Wireless ecosystem announcement",
+          "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Development",
+      "headline": "Chazy weighs a data center against its rural priorities",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "A proposed 40-megawatt data center at Chazy’s former Wyeth Pharmaceuticals property is drawing opposition ahead of a December 7 planning-board public meeting, NCPR reports.",
+        "Town Supervisor Dan Vesco sees potential tax-base benefits from the investment, while opponents question energy costs, water use, noise and how many lasting jobs it would create.",
+        "The developers’ descriptions of on-site power and cooling arrangements remain claims to examine during review, and the project still needs town and county scrutiny.",
+        "The dispute puts a concrete local question behind the computing boom: what would this particular facility contribute to the community that hosts it?"
+      ],
+      "sources": [
+        {
+          "label": "North Country Public Radio · Chazy proposal and competing views",
+          "url": "https://www.northcountrypublicradio.org/news/story/54313/20261203/proposed-data-center-in-chazy-faces-opposition-ahead-of-public-meeting"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
