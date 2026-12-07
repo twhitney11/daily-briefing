@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "generator": "Native image_gen",
+  "original_path": "/workspace/generated_images/exec-32632024-e34e-48fc-a617-01a25ad24348.png",
+  "original_sha256": "0d9b7309c36c6b799eaf2450da52f241a7743f6677b48bbe8db695eadaddb7b2",
+  "optimized_path": "assets/2026-12-07/hero.webp",
+  "optimized_sha256": "7c73e21958dc4f6e2d9e00b57308bd26cae013bef04b4d578af97776b85ba7b8",
+  "dimensions": [
+    1536,
+    768
+  ],
+  "bytes": 395670,
+  "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied.",
+  "credit": "AI-generated editorial illustration \u00b7 The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+  "checked": "2026-12-07",
+  "alterations": "Resized and encoded as WebP using scripts/optimize_image.py; original retained."
+}

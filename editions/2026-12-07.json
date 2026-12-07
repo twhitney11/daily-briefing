@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/New_York",
+  "intro": "Five stories about what makes the next step possible: returning to college, testing AI fairly, protecting software downloads, improving flight and preparing public buildings for cleaner energy.",
+  "hero": {
+    "path": "assets/2026-12-07/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual paper collage of credits leading to a college doorway, cyclone forecast paths, a shielded download, a hybrid jet engine and a snowy town hall with a heat pump.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Adult learners",
+      "headline": "Old college credits can become a new route to graduation",
+      "news_date": "2026-12-02",
+      "sentences": [
+        "SUNY Oswego’s new profile of returning student Richard Puhl shows how a degree begun in 1984 can become reachable again through online study and recognition of previous coursework.",
+        "The university accepted approximately 96 of his existing credits toward its integrative professional studies program, allowing him to continue studying from Iowa.",
+        "He is also developing a portfolio that connects professional experience to potential academic credit, with advising and instructor support helping him navigate the return.",
+        "The story makes the practical ingredients of adult degree completion visible: usable credits, a workable schedule and help translating experience into a path forward."
+      ],
+      "sources": [
+        {
+          "label": "SUNY Oswego · Returning student profile",
+          "url": "https://ww1.oswego.edu/news/story/40-years-later-one-degree-go-richard-puhl-finds-his-way-back-oswego"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Scientific evaluation",
+      "headline": "A weather test asks what the language model actually adds",
+      "news_date": "2026-12-04",
+      "sentences": [
+        "A new research paper tests whether language models improve tropical-cyclone forecasts when every competing method receives the same underlying tool outputs.",
+        "Across 1,433 forecast cycles from two held-out seasons, the authors found no measurable advantage for the tested zero-shot language models over fixed combinations of those inputs.",
+        "Training on earlier seasons brought one model up to a supervised comparison method, suggesting that task-specific learning mattered more than general conversational ability in this experiment.",
+        "The study offers a useful evaluation principle for scientific AI: compare against strong methods using the same evidence before crediting the language model with an improvement."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · Controlled tropical-cyclone evaluation",
+          "url": "https://arxiv.org/abs/2612.07644"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Software supply chain",
+      "headline": "Even an official download page can point to the wrong installer",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "G.SKILL says unauthorized changes to download links on its official website redirected visitors to malicious software, and that it removed the affected links on December 5 in its UTC+8 time zone.",
+        "The company’s December 7 notice asks anyone who downloaded software on or after November 30 not to run those installers and to change potentially affected passwords from a separate trusted device.",
+        "For users who already executed downloaded files, G.SKILL recommends a clean Windows installation because the extent of possible additional malware remains unknown.",
+        "The warning illustrates a supply-chain trust problem: reaching the genuine vendor website does not by itself establish that a linked installer is safe."
+      ],
+      "sources": [
+        {
+          "label": "G.SKILL · Official download security notice",
+          "url": "https://www.gskill.com/community/1502239313/1796637082/G.SKILL-Issues-Security-Notice-Regarding-Website-Software-Downloads"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Science · Aviation",
+      "headline": "A more efficient jet engine moves from parts toward a working core",
+      "news_date": "2026-12-03",
+      "sentences": [
+        "NASA reports that the first phase of its Hybrid Thermally Efficient Core project has met its goals after testing materials, compressors, turbines and hybrid-electric components with industry partners.",
+        "A simulation informed by those tests predicted 6.23% lower fuel use for an engine combining the technologies, within the project’s eventual 5–10% reduction target.",
+        "The next phase will integrate the advances into an engine-core demonstration under NASA’s Subsonic Vehicle Technologies project.",
+        "The distinction matters: the reported fuel saving is a modeled estimate, while proving the combined hardware remains the next engineering step."
+      ],
+      "sources": [
+        {
+          "label": "NASA · HyTEC first-phase results",
+          "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Municipal energy",
+      "headline": "Clean-energy grants add a shared learning route for town halls",
+      "news_date": "2026-12-01",
+      "sentences": [
+        "NYSERDA has reopened its Clean Energy Communities program with more than $18.5 million and two routes for municipalities to pursue efficiency and electrification projects.",
+        "Alongside an action-based funding track, a new cohort track will bring local governments together to assess municipal buildings, prioritize preparatory improvements and consider grid requirements.",
+        "The first cohort is expected to include up to 15 governments, with awards of up to $300,000 over two years and initial proposals due January 14, 2027.",
+        "The approach pairs money with planning capacity, addressing the work a community must do before it can confidently electrify its buildings."
+      ],
+      "sources": [
+        {
+          "label": "NYSERDA · Clean Energy Communities reopening",
+          "url": "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-12-01-NYSERDA-Announces-Over-18-Million-Avail-For-Clean-Energy-Actions"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
