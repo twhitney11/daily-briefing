@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/New_York",
+  "intro": "Five stories about the systems behind discovery and everyday life: helping students stay enrolled, keeping AI teams adaptable, protecting software releases, surveying the cosmos and funding child care.",
+  "hero": {
+    "path": "assets/2026-12-08/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual paper collage of galaxies above a college path, books and groceries, geometric agents tending a garden, a shielded software conveyor and a child-care room in a snowy town.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Student success",
+      "headline": "Sullivan’s first ASAP semester puts everyday costs on the completion agenda",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "SUNY Sullivan enrolled 104 students in its first semester of the Advancing Success in Associate Pathways program this fall and aims to reach 150 in spring 2027.",
+        "ASAP combines personalized advising, academic support and career development with help covering textbooks, groceries and transportation.",
+        "The milestone comes as SUNY’s ASAP and related ACE programs reach 10,000 students across 44 campuses.",
+        "Sullivan’s launch makes the practical barriers to staying enrolled part of the college-completion strategy, although its first semester does not yet establish long-term graduation results."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Sullivan ASAP milestone",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-7-26/sullivan.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Cooperation research",
+      "headline": "Cooperating AI agents can become too settled in their roles",
+      "news_date": "2026-12-04",
+      "sentences": [
+        "A new preprint finds a potential weakness in cooperative AI teams: agents rewarded for collective success can specialize so strongly that they stop exploring useful alternatives.",
+        "The researchers tested reinforcement-learning and language-model agents in simulated dilemmas that balance producing resources now with maintaining the resources needed later.",
+        "Cooperative groups initially performed better, but maintenance specialists explored less over time, sometimes allowing shared resources and group performance to deteriorate.",
+        "The result is a warning to test adaptability alongside teamwork in these controlled settings, rather than evidence that cooperation generally fails."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · Cooperative agents specialize more but explore less",
+          "url": "https://arxiv.org/abs/2612.07273"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Enterprise IT · Software integrity",
+      "headline": "HashiCorp investigates activity in its build and signing systems",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "HashiCorp says it detected potentially malicious activity in its continuous-integration systems on December 5 and is investigating possible unauthorized use of credentials involved in building, signing and distributing software.",
+        "The company has taken containment measures, is rotating affected credentials and has restricted new releases as a precaution.",
+        "Its December 7 advisory says it has found no evidence so far that published community or enterprise releases were compromised, while emphasizing that the investigation continues.",
+        "For customers, the immediate issue is release integrity: the vendor recommends reviewing logs, using Terraform dependency lock files and temporarily avoiding automated upgrades."
+      ],
+      "sources": [
+        {
+          "label": "HashiCorp · HCSEC-2026-64 advisory",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Survey astronomy",
+      "headline": "Roman’s first images turn a galaxy cluster into a vast cosmic map",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "NASA has released the Roman Space Telescope’s first images, including a view of the Abell 3128 galaxy cluster roughly 800 million light-years away.",
+        "The telescope’s 300-megapixel infrared instrument captures hundreds of cluster members alongside thousands of galaxies in the foreground and background across a field larger than the full Moon.",
+        "Roman can also collect spectra, separating light into wavelengths that help astronomers determine distances and build a three-dimensional picture of the scene.",
+        "The release demonstrates the observatory’s broad survey capability ahead of core surveys scheduled to begin in January 2027."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Roman’s first galaxy-cluster images",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Child care",
+      "headline": "New York’s child-care debate turns to who pays for expansion",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "Governor Kathy Hochul is proposing tax changes to fund universal child care, including raising the top corporate franchise tax rate from 7.25% to 8.25% for businesses with taxable income above $10 million, WABC reports.",
+        "The plan also includes changes to the pass-through entity tax for the highest earners, with the administration projecting more than $3 billion in additional annual revenue overall.",
+        "Supporters frame child-care affordability as a way to help families remain in New York, while critics warn that higher business taxes could discourage investment.",
+        "This is a proposed funding approach, not an enacted expansion of child-care benefits."
+      ],
+      "sources": [
+        {
+          "label": "WABC · Hochul’s child-care funding proposal",
+          "url": "https://abc7ny.com/post/gov-kathy-hochul-proposes-tax-changes-pay-universal-child-care-new-york/20127998/"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
