@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-09",
+  "timezone": "America/New_York",
+  "intro": "Five stories about looking beneath the surface: the homes New York needs, signals hidden in AI text, software dependencies, the solar system’s restless boundary and gadgets worth repairing.",
+  "hero": {
+    "path": "assets/2026-12-09/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual printmaking collage of a glowing solar windsock above snowy homes, patterned paper strips, a shielded server and a keyboard-and-battery repair bench.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "New York · Housing",
+      "headline": "New York added homes, but households grew faster",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "A new state comptroller report finds that New York added just over 530,000 housing units between 2015 and 2025 while gaining more than 630,000 households, leaving a widening gap between supply growth and household formation.",
+        "The housing stock grew 6.5%, compared with 10% nationally, while the state’s average home sales price rose 76.6% over the decade.",
+        "The county data covers a different period, 2014–2024, and shows that 19 counties lost housing units, including a decline of more than 3% in Hamilton County.",
+        "The findings make clear that the supply challenge extends beyond big-city construction and warrants tracking whether new development actually improves local availability."
+      ],
+      "sources": [
+        {
+          "label": "New York State Comptroller · Housing construction report",
+          "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-slow-housing-growth-deepens-new-yorks-affordability-crisis"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Text provenance",
+      "headline": "A text watermark that budgets how much it changes the writing",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "A new preprint introduces textGrain, a method that embeds a detectable statistical signal while a language model generates text.",
+        "Its central idea is to set an adjustable budget for how much the watermark reduces randomness at each word-fragment choice, tying detection strength to the diversity of possible output.",
+        "The authors report competitive trade-offs in their experiments and describe a less costly implementation using vocabulary blocks and speculative sampling.",
+        "This is research on deliberately watermarked generation, not a universal test that can establish whether any arbitrary passage was written by AI."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · textGrain research preprint",
+          "url": "https://arxiv.org/abs/2612.12290"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise systems",
+      "headline": "An ASP.NET alert puts hidden application dependencies in focus",
+      "news_date": "2026-12-09",
+      "sentences": [
+        "Britain’s National Cyber Security Centre says a critical Microsoft .NET Framework vulnerability is being actively exploited and urges affected organizations to act immediately.",
+        "The exposure can extend beyond an obvious web-server installation to Microsoft and third-party applications that use vulnerable ASP.NET functionality.",
+        "The agency directs defenders to Microsoft’s advisory and updates, with containment and continued investigation forming part of its response guidance.",
+        "The broader operational lesson is to identify the applications that depend on the affected framework, rather than assuming a server inventory alone captures the full exposure."
+      ],
+      "sources": [
+        {
+          "label": "UK NCSC · Active exploitation alert",
+          "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Heliophysics",
+      "headline": "A wispy filament reveals a restless edge to our solar neighborhood",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "NASA’s first six months of IMAP observations reveal a previously unresolved filament at the boundary of the heliosphere, the vast bubble formed by the solar wind.",
+        "The spacecraft maps this distant region by collecting energetic neutral atoms that travel back toward the Sun, carrying information about where they originated.",
+        "Researchers think the filament reflects vortices that scallop the boundary as solar activity changes, but will track its movement to test that explanation.",
+        "The results offer a more detailed picture of the region that helps shield the solar system from cosmic rays, including new structure in its elongated tail."
+      ],
+      "sources": [
+        {
+          "label": "NASA · IMAP’s first detailed boundary maps",
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Gadgets · Repairability",
+      "headline": "Replacement batteries reach Apple’s everyday desk accessories",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "Apple has expanded its Self Service Repair store to offer replacement batteries for supported Magic Keyboard, Magic Mouse and Magic Trackpad models, according to 9to5Mac.",
+        "The expansion includes tools for sale or rental, while additional recent MacBook Pro and iPad mini models also gain parts and repair support.",
+        "For accessories that may otherwise remain useful after their batteries wear down, official parts access creates another route to keeping the hardware in service.",
+        "The change expands repair options, although the work still depends on the correct model-specific parts, tools and repair instructions."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac · Self Service Repair expansion",
+          "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
