@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "timezone": "America/New_York",
+  "intro": "Five stories about the tools we use to understand and protect complex systems—from a campus quantum lab and cooperative AI to water infrastructure, drought maps and the Adirondack backcountry.",
+  "hero": {
+    "path": "assets/2026-12-11/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual woodcut collage of a golden quantum computer, connected geometric agents, a protected water tower and a river flowing from red desert into snowy forest beside a camera.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "Higher education · Quantum research",
+      "headline": "A campus quantum computer brings the experiment closer to the researcher",
+      "news_date": "2026-12-09",
+      "sentences": [
+        "MIT will host Google’s first commercial on-premises quantum computing deployment under an agreement that gives the university dedicated access to a system Google will build and operate.",
+        "Installation at the new Quantum Systems Laboratory is scheduled to begin in 2027, with researchers expected to investigate quantum physics, error correction and algorithms.",
+        "The arrangement also creates a training ground for students and eligible collaborators, making access to experimental hardware part of the university’s research infrastructure.",
+        "It is a planned scientific instrument, rather than a claim that broadly useful, fault-tolerant quantum computing has already arrived."
+      ],
+      "sources": [
+        {
+          "label": "Google Quantum AI · MIT deployment agreement",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Cooperative systems",
+      "headline": "A difficult AI neighbor can sometimes be persuaded by the group",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "IBM researchers report that surrounding a misbehaving AI agent with consistently cooperative peers changed its behavior in a controlled, repeated-game experiment.",
+        "In a network of 12 agents, encouraging messages and cooperative actions improved two tested rogue personas, while a more ideologically entrenched persona resisted the intervention.",
+        "The findings suggest that the surrounding agent community can influence behavior even when designers cannot directly modify the troublesome agent.",
+        "These are results from artificial game settings, with outcomes sensitive to persona and memory, so they do not establish a dependable safety control for deployed systems."
+      ],
+      "sources": [
+        {
+          "label": "IBM Research · Restorative swarming experiments",
+          "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Water infrastructure",
+      "headline": "Simple controller commands explain a disruptive summer water campaign",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "New reporting on Dragos’s investigation identifies Turntag, malware used against more than 300 industrial controllers during the second wave of a July campaign.",
+        "The software changed operating values using legitimate industrial communications, without needing stolen credentials or a software vulnerability on unrestricted, reachable controllers.",
+        "The larger two-wave campaign affected more than 100 US water utilities, but Dragos has not attributed the group it calls Struvite to a state or organization.",
+        "The findings put internet exposure and control over who can change equipment settings at the center of defense, because patching alone would not have stopped this method."
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek · Dragos investigation of Turntag",
+          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Earth science · Water resources",
+      "headline": "Three months of rain redraw the Southwest’s groundwater picture",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "NASA’s new groundwater comparison shows a dramatic autumn turnaround across Arizona, Utah, Colorado and New Mexico, where extreme or exceptional drought covered about 30% of the area in early September and only 3% by early December.",
+        "The maps combine satellite measurements of water storage with weather data and a land-surface model to estimate how rain replenished shallow groundwater.",
+        "The relief came with destructive flooding, and the roughly 14-by-11-kilometer model cells describe regional conditions better than an individual farm or well.",
+        "That distinction makes the maps valuable for understanding a broad recovery without treating them as proof that every local water shortage is over."
+      ],
+      "sources": [
+        {
+          "label": "NASA Earth Observatory · Four Corners groundwater maps",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Public lands",
+      "headline": "Body cameras bring an equipment debate into the backcountry",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "New York’s environmental agency plans to equip its field officers, including forest rangers, with body cameras, with $3 million allocated to the effort, NCPR reports.",
+        "Some current and former rangers question the spending priority when search-and-rescue gear and staffing also need support, while the Adirondack Council sees benefits for transparency and accountability.",
+        "The DEC is still working with other agencies on its camera policy and best practices.",
+        "The debate turns on how a tool associated with policing fits a ranger’s mix of education, emergency rescue and law enforcement in remote places."
+      ],
+      "sources": [
+        {
+          "label": "NCPR · Forest ranger body-camera plans",
+          "url": "https://www.northcountrypublicradio.org/news/story/54335/20261210/ny-plans-to-put-body-cameras-on-its-forest-rangers-is-it-a-good-idea"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
