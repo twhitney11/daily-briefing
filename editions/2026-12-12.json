@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-12",
+  "timezone": "America/New_York",
+  "intro": "Who gets to guide what comes next? Five stories connect campus leadership, fast-moving AI opponents, the software inside a gateway, a distant cosmic pair and a North Country shop’s new owners.",
+  "hero": {
+    "path": "assets/2026-12-12/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual collage of readers on a staircase, opposing chesslike figures around a golden gate, a small hardware shop and shared keys beneath two glowing cosmic rings.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Campus leadership",
+      "headline": "SUNY’s next campus leaders get a shared training ground",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "SUNY has selected 34 faculty and administrative professionals for its 2027 Leadership Institutes fellowship class, supported by New York State.",
+        "The institutes include programs focused on Asian American, Native Hawaiian and Pacific Islander leadership, Black leadership, disability support and Hispanic leadership, with eligibility open to people from all backgrounds.",
+        "The aim is to prepare campus leaders to support students who encounter barriers to higher education, making staff development part of the system’s student-success strategy."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · 2027 leadership fellowship class",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-11-26-2/leads.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Adversarial testing",
+      "headline": "Fast AI opponents expose the limits of keeping up by hand",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "METR’s new research note examines AI agents competing over a software service, playing social-deception games and trying to divert other agents from assigned work.",
+        "Across these preliminary case studies, agents could act at a pace humans struggled to follow, yet also made conspicuous mistakes and became overconfident in their defenses.",
+        "The service-control experiment included only eight runs and one human security professional, so it cannot establish a general ranking of human and AI defenders.",
+        "The practical question is how to evaluate systems against active opponents when speed, adaptation and basic operational mistakes all affect the outcome."
+      ],
+      "sources": [
+        {
+          "label": "METR · Agents versus adversaries",
+          "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "A small parsing dependency can stall a major gateway",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "IBM has released a DataPower Gateway bulletin for CVE-2026-93749, a source-map-js flaw that can block the event loop and stop a service from handling other requests.",
+        "The affected ranges are 10.6.0.0–10.6.0.11 and 11.0.0.0–11.0.0.3; IBM identifies 10.6.0.12 and 11.0.0.4 as the fixed releases and lists no workaround.",
+        "The notice illustrates why an enterprise appliance’s security depends on its bundled libraries as well as its headline features, and gives administrators concrete versions to check."
+      ],
+      "sources": [
+        {
+          "label": "IBM · DataPower Gateway security bulletin",
+          "url": "https://www.ibm.com/support/pages/node/7300342"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Cosmic evolution",
+      "headline": "A natural magnifying glass separates two ancient black holes",
+      "news_date": "2026-12-09",
+      "sentences": [
+        "Deeper Chandra X-ray observations, combined with Very Large Telescope data, confirm two growing supermassive black holes about 570 light-years apart in the distant system MG B2016+112.",
+        "Gravitational lensing magnified the system enough to distinguish the pair as it appeared when the universe was about two billion years old, helping rule out a jet as the explanation for the second source.",
+        "The observations offer a close view of how black holes approach one another after galaxies merge, but the pair is not yet gravitationally bound to each other and a final merger is not imminent."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Chandra confirms a close black-hole pair",
+          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Local business",
+      "headline": "Coakley’s next generation of owners already works there",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "New reporting from NCPR details Coakley’s Home and Hardware’s transition to a worker-owned cooperative after its longtime owner sold the business to employees on October 30.",
+        "The Canton and Saranac Lake business has about 50 employees and 32 worker-owners, with a board and management structure developed with help from the Cooperative Development Institute.",
+        "The transition offers a concrete answer to a common rural succession problem: how a retiring owner can keep a business locally rooted while giving employees a stake in its future."
+      ],
+      "sources": [
+        {
+          "label": "NCPR · Coakley’s worker-ownership transition",
+          "url": "https://www.northcountrypublicradio.org/news/story/54336/20261211/coakley-s-hardware-is-now-a-worker-owned-cooperative"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
