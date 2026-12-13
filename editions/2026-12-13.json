@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "timezone": "America/New_York",
+  "intro": "What makes a promising path hold up? Five stories test the routes from chemistry to life, from AI experiments to real improvement, from shared hardware to secure clouds, and from public rules and trail plans to thriving communities.",
+  "hero": {
+    "path": "assets/2026-12-13/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual collage of molecular chains, a machine examining a sealed envelope, connected server rooms, a courthouse with a botanical leaf, and an imagined mountain lodge along a winding path.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Origins of life",
+      "headline": "A folded chain offers a possible first step toward life",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "A team including Stony Brook’s Ken Dill reports experimental support for the foldcat hypothesis: simple molecular chains can fold into shapes that help build more complex chains.",
+        "Using synthetic peptide mimics, the researchers found compact structures with cavities that promote peptide-bond formation, offering a possible bridge between disordered chemistry and protein-like behavior.",
+        "The work makes one proposed route toward life more experimentally concrete; it does not establish that this was the route taken on early Earth or show that living cells were created."
+      ],
+      "sources": [{"label": "Stony Brook University · Experimental support for foldcat", "url": "https://news.stonybrook.edu/newsroom/press-release/general/what-were-the-true-origins-of-life-on-earth/"}],
+      "image": null
+    },
+    {
+      "category": "AI · Research evaluation",
+      "headline": "An AI’s better experiment still has to pass a hidden test",
+      "news_date": "2026-12-08",
+      "sentences": [
+        "The new RSI-Exam 1.0 preprint introduces 80 research tasks across six domains, asking AI agents to improve a working method and then testing the result on unseen inputs.",
+        "Agents receive up to 12 hours to revise code and run experiments, but a separate verifier evaluates their final submission on hidden data.",
+        "All 19 evaluated model-and-harness systems scored lower on hidden inputs than on the examples they could inspect, underscoring the difference between improving a visible metric and producing a method that generalizes.",
+        "The benchmark measures bounded research improvements, rather than demonstrating open-ended recursive self-improvement."
+      ],
+      "sources": [{"label": "arXiv · RSI-Exam 1.0 preprint", "url": "https://arxiv.org/abs/2612.12838"}],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Cloud infrastructure",
+      "headline": "A network card can become a door between cloud tenants",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "Intel’s Etherscape research describes how flaws in a virtualized network accelerator’s control channel can let a guest virtual machine reach the host operating system’s kernel.",
+        "The team says related investigation uncovered more than 25 high- and critical-severity vulnerabilities, with updates and mitigations coordinated before disclosure.",
+        "The lesson for cloud operators is that tenant isolation depends on accelerator drivers as well as the hypervisor: hardware added for speed also expands the software boundary that needs scrutiny."
+      ],
+      "sources": [{"label": "Intel · Etherscape research and defensive implications", "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/etherscape-network-cards-cloud-isolation.html"}],
+      "image": null
+    },
+    {
+      "category": "Cannabis · State and local policy",
+      "headline": "Cannabis court rulings clarify who gets to set the rules",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "New York’s Office of Cannabis Management has published details of three court decisions issued between October 26 and November 25 that dismissed challenges involving dispensary approvals, a proposed lease and municipal restrictions.",
+        "According to the agency, the rulings left the disputed state decisions in place, including a proximity waiver challenged by a competitor and advisory opinions challenged by three Long Island towns.",
+        "The cases highlight how business competition and local land-use preferences interact with statewide cannabis authority, while the agency also notes that a related appellate ruling faces a request for further review."
+      ],
+      "sources": [{"label": "New York OCM · Three court decisions and their scope", "url": "https://cannabis.ny.gov/news/new-york-cannabis-regulators-secure-three-court-victories-involving-dispensary-approvals-and"}],
+      "image": null
+    },
+    {
+      "category": "North Country · Trails and rural economy",
+      "headline": "A future Adirondack lodge starts with a well and a septic system",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "Adirondack Hamlets to Huts has received a $265,000 Northern Border Regional Commission grant for the first phase of a trail-lodging project near Griffin Gorge in Wells, NCPR reports.",
+        "The money supports demolition, planning, a well and a septic system on an 18-acre donated property, with a roughly 40-person lodge and yurt complex envisioned for later phases.",
+        "The nonprofit still needs to raise $66,000 and, if it does, expects the infrastructure work to finish in summer 2029, followed initially by a temporary campsite.",
+        "The longer-term idea is to connect hiking and biking routes with village businesses, spreading outdoor tourism’s benefits beyond trailheads."
+      ],
+      "sources": [{"label": "NCPR · Wells trail-lodging grant and timeline", "url": "https://www.northcountrypublicradio.org/news/story/54351/20261211/adk-hamlets-to-huts-awarded-grant-to-build-trail-lodging-in-wells"}],
+      "image": null
+    }
+  ]
+}
