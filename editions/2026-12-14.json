@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "timezone": "America/New_York",
+  "intro": "Hidden connections shape what happens next: the counselor who opens a college pathway, the supplier behind several AI systems, the software shared across agencies, and signals that reveal a distant spacecraft or the water beneath our feet.",
+  "hero": {
+    "path": "assets/2026-12-14/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual collage linking an open book and steps, shared data networks, a shielded civic building, a radio telescope under stars, and a sensor truck above roots and soil water.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Career pathways",
+      "headline": "A route back to college reaches workers rebuilding their careers",
+      "news_date": "2026-12-11",
+      "sentences": [
+        "SUNY and New York’s Workers’ Compensation Board have held a joint information session connecting injured workers with the Reconnect college program, with a recording available for people who missed it.",
+        "The initiative covers tuition, fees, books and supplies for eligible adults ages 25–55 pursuing associate degrees in high-demand fields, and the board’s vocational rehabilitation counselors are helping identify potential students.",
+        "The outreach links an existing education benefit to a specific turning point: a work-related injury that makes returning to a former occupation difficult."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Injured-worker outreach and session recording",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-11-26/wc-reconnect.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Data supply chains",
+      "headline": "Competing AI models can share the same upstream weak spot",
+      "news_date": "2026-12-09",
+      "sentences": [
+        "A new Cambridge-led preprint maps 1,950 commercial supply relationships among 1,386 organizations involved in data, annotation work and models.",
+        "The researchers find that leading developers share direct data and labor suppliers more often than their numbers of trading partners alone would predict.",
+        "That overlap suggests a practical risk: faulty inputs from one supplier could reach several competing systems, so buying multiple models may still leave common dependencies.",
+        "The map reconstructs publicly documented relationships rather than a complete inventory of private contracts, and the findings remain preprint research."
+      ],
+      "sources": [
+        {
+          "label": "arXiv · Shared roots, national divides",
+          "url": "https://arxiv.org/abs/2612.15301"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Public infrastructure",
+      "headline": "A shared web-server flaw sends a hacking wave across government",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "Reuters reports that AI-assisted attackers exploited a Microsoft IIS weakness against NASA, the Energy Department, the Patent Office and dozens of other government bodies.",
+        "The report draws on exposed attacker records, but the overall severity remains unclear; the Patent Office described its impact as limited and said it had found no evidence of sensitive-data compromise.",
+        "The incident shows how widely shared software can turn a single flaw into a public-service problem across many institutions at once."
+      ],
+      "sources": [
+        {
+          "label": "Reuters · Government intrusions and agency responses",
+          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Long-distance engineering",
+      "headline": "Voyager’s recovery gets help from a 1981 troubleshooting record",
+      "news_date": "2026-12-10",
+      "sentences": [
+        "Voyager 1 resumed sending engineering telemetry on December 8 after a November 14 interruption, NASA says, following a reset and correction of settings in its flight data subsystem.",
+        "Records from a similar 1981 communications problem helped the team identify a way forward, although engineers are still investigating what caused the latest settings error.",
+        "The spacecraft remains in a mode that does not return science data while health checks continue, and its distance makes each command-and-response cycle take about two days.",
+        "The recovery illustrates the enduring value of technical archives when the equipment being maintained is nearly half a century old and far beyond physical reach."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Voyager 1 telemetry recovery",
+          "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Environmental technology · Water",
+      "headline": "A truck counts cosmic-ray particles to read the moisture below",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "NPR reports on a Colorado State University project using a truck-mounted cosmic-ray neutron sensor to map soil moisture across a Wyoming wildfire scar.",
+        "The instrument detects naturally occurring particles whose behavior changes with water in the soil, while researchers use handheld measurements to calibrate the moving survey.",
+        "The team is comparing areas managed differently after the fire to understand how those choices affect water retention; the work has not yet established a winning treatment.",
+        "The broader promise is better information for forest recovery, reservoir management and irrigation, extending soil measurements beyond isolated probe locations."
+      ],
+      "sources": [
+        {
+          "label": "NPR via WLRN · Cosmic-ray soil-moisture field reporting",
+          "url": "https://www.wlrn.org/npr-breaking-news/2026-12-14/cosmic-ray-neutron-sensors-sound-like-sci-fi-theyre-real-and-a-boon-to-humans"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
