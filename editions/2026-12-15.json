@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-15",
+  "timezone": "America/New_York",
+  "intro": "Good decisions begin with knowing what is already there: exposed campus data, the tasks people give AI, encryption running on a network, discoveries waiting in an archive, and the origins of products on a shelf.",
+  "hero": {
+    "path": "assets/2026-12-15/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual winter collage of a shielded campus doorway, data calendar, magnified network locks, a sprout in an archive beneath the Moon, and a leaf beside linked inventory tags.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Digital services",
+      "headline": "SUNY’s breach response reaches beyond the campus network",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "SUNY says recent cyberattacks, including attacks on its vendors, affected information about members of its community and that it is coordinating responses with campuses.",
+        "The system says it works with campuses and vendors to notify people whose personal data was compromised and, where appropriate, provide identity-protection tools.",
+        "Its statement also leaves open proactive interruptions to digital services, highlighting how protecting records can require disrupting the systems students and staff rely on.",
+        "The announcement does not identify the affected campuses, vendors or number of people, so it cannot establish the scale of the incidents."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Statement on recent data breaches",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-14-26-1/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Measuring adoption",
+      "headline": "AI’s economic footprint gets a monthly measuring stick",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "Anthropic is moving its Economic Index data to monthly releases, starting with datasets through October 2026 covering Chat and Cowork, its first-party API, and Claude Code.",
+        "The company rebuilt its sampling and classification pipeline and says the new series should be treated as a fresh baseline, with trends compared within that series rather than against earlier reports.",
+        "More frequent public data could help researchers distinguish lasting changes in work from a single release’s excitement, but activity on one vendor’s products is not a census of the economy or proof of job displacement."
+      ],
+      "sources": [
+        {
+          "label": "Anthropic · December Economic Index data release",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Enterprise IT · Cryptography",
+      "headline": "An encryption migration starts by measuring the network",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "Illinois researchers are presenting PQSee, a free, open-source analyzer that identifies cryptographic protocols in network traffic and measures adoption of quantum-resistant alternatives.",
+        "NCSA says the tool processes packets or existing monitoring data without decrypting communications and has been demonstrated on campus infrastructure and the FABRIC research testbed.",
+        "That inventory gives network teams a practical basis for deciding what to migrate and tracking progress, rather than assuming a new purchasing policy has changed what is actually running.",
+        "The project is also hosting a December 17 webinar for the research and education community; the tool measures readiness rather than guaranteeing that a network is secure."
+      ],
+      "sources": [
+        {
+          "label": "NCSA · PQSee and research-network readiness",
+          "url": "https://www.ncsa.illinois.edu/2026/12/15/is-your-network-ready-for-quantum-computing/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space science · Open data",
+      "headline": "NASA’s next discovery could come from an experiment already flown",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "NASA’s Data to Discovery Challenge offers $380,000 in prizes for new findings drawn from its existing Open Science Data Repository, with the first submission deadline on February 23, 2027.",
+        "Two tracks focus on astronaut health and reliable space crops, and participation extends to independent and citizen scientists as well as researchers across career stages.",
+        "Shared metadata makes it possible to combine experiments that originally asked different questions, giving old spaceflight data a chance to answer problems that no single mission was designed to solve."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Data to Discovery Challenge",
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Cannabis policy",
+      "headline": "A new cannabis law makes the product’s paper trail matter more",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "Governor Kathy Hochul signed New York’s Cannabis Supply Chain Integrity and Anti-Inversion Act on December 14, targeting illicit cannabis entering the regulated market.",
+        "The law addresses false testing and inventory records, adds civil penalties and license consequences, and takes effect 180 days after enactment.",
+        "The practical issue is traceability: a licensed storefront cannot by itself establish that the products behind its counter came through a lawful, documented supply chain."
+      ],
+      "sources": [
+        {
+          "label": "New York Assembly · A10698B text and signed status",
+          "url": "https://assembly.state.ny.us/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&Votes=Y&bn=A10698&term="
+        },
+        {
+          "label": "Marijuana Moment · Signing and enforcement provisions",
+          "url": "https://www.marijuanamoment.net/new-york-governor-signs-bill-cracking-down-on-cannabis-inversion-of-illicit-products-into-legal-market/"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
