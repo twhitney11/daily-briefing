@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "timezone": "America/New_York",
+  "intro": "What proves that a system is ready? Today: showing what students actually learned, teaching a robot the layout, checking a hidden security assumption, watching clouds through a full day, and rehearsing an emergency before it happens.",
+  "hero": {
+    "path": "assets/2026-12-16/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual winter collage of a student with an open book, a robot navigating a floor plan, a locked cabinet, satellites observing ice clouds, and a preparedness roundtable.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Teaching and learning",
+      "headline": "SUNY asks how a course can show what a student actually learned",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "SUNY’s trustees advanced a teaching-and-learning AI resolution on December 15, opening a further 45-day feedback period on its policy addendum before finalization.",
+        "The proposed expectations include assessments that distinguish skills students can demonstrate with and without AI, clearer course rules, and human review rather than sole reliance on AI detectors in misconduct decisions.",
+        "For asynchronous courses, options such as oral presentations or progressive assignments would help demonstrate learning while preserving flexible access.",
+        "The practical shift is toward designing evidence of understanding into a course, with implementation expectations extending into the 2027–28 academic year."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · December 15 board resolution",
+          "url": "https://www.suny.edu/about/leadership/board-of-trustees/meetings/webcastdocs/Reso_Responsible_AI_Leadership.pdf"
+        },
+        {
+          "label": "Inside Higher Ed · Policy and faculty context",
+          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Robotics",
+      "headline": "A video tour helps a robot reuse skills in an unfamiliar home",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "A new research preprint describes a system that turns a single video tour into spatial guidance for an existing robot policy, helping it navigate and move objects in unfamiliar room layouts.",
+        "Across ten simulated tasks, explicitly predicting the environment’s three-dimensional structure transferred better to new layouts than representations that looked strongest in familiar settings.",
+        "In the hardest unseen layouts, one tested policy’s full-task success rose from 4.0 percent to 18.5 percent: a substantial improvement that still leaves most complete tasks unfinished.",
+        "The result suggests that knowing where to go can be a separate bottleneck from knowing how to manipulate objects, but simulation results do not establish household reliability."
+      ],
+      "sources": [
+        {
+          "label": "Wilcox and colleagues · Research preprint",
+          "url": "https://arxiv.org/abs/2612.24470"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise software",
+      "headline": "An office-server flaw exposes a difference hidden in the runtime",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "An actively exploited ONLYOFFICE Workspace vulnerability entered CISA’s exploited-flaw catalog on December 15, according to reporting published today.",
+        "The original investigators found that affected Community Server installations on Mono accepted unsigned page-state data, enabling command execution before login; a protection enforced by Microsoft’s newer .NET Framework was not enforced the same way by Mono.",
+        "ONLYOFFICE’s November 12.9 release enabled the missing validation, while the investigators advise checking for earlier compromise as well as upgrading.",
+        "The broader lesson for IT teams is that deploying the same application on a different runtime can change a security assumption that appears settled in the configuration."
+      ],
+      "sources": [
+        {
+          "label": "Barricade Cyber Solutions · Original investigation",
+          "url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
+        },
+        {
+          "label": "ONLYOFFICE · Version 12.9 security changes",
+          "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
+        },
+        {
+          "label": "The Hacker News · December 16 exploitation update",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Earth science",
+      "headline": "Two small satellites prepare to watch ice clouds around the clock",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "NASA reports that the two instruments for its PolSIR mission have been secured to their spacecraft, moving the microwave-sized satellites toward environmental testing ahead of planned June 2027 launches.",
+        "The pair will observe tropical and subtropical ice clouds from orbits separated by three to nine hours, helping researchers reconstruct how the clouds develop and fade across a full day.",
+        "Because clouds can both cool and warm the planet, measuring their changing properties could sharpen understanding of Earth’s energy balance.",
+        "Thermal, vacuum and vibration tests remain ahead; this is a spacecraft-integration milestone, not a launch announcement."
+      ],
+      "sources": [
+        {
+          "label": "NASA · PolSIR integration update",
+          "url": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "World · Public-health preparedness",
+      "headline": "A containment certificate gets a real-world rehearsal",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "WHO’s new account of an October exercise in Indonesia describes more than 40 participants rehearsing a hypothetical poliovirus containment breach, from raising an alert and testing samples to briefing the media.",
+        "The exercise followed certification of vaccine producer PT Bio Farma’s containment arrangements and brought national and local authorities together with laboratory and company staff.",
+        "Participants identified coordination, emergency procedures and public communication as areas to strengthen, with national response procedures and prepared public-information materials planned next.",
+        "The story is about testing institutional readiness before an emergency; the reported breach was simulated, not an actual release."
+      ],
+      "sources": [
+        {
+          "label": "WHO Indonesia · Exercise report",
+          "url": "https://www.who.int/indonesia/news/detail/15-12-2026-practising-for-the-unexpected-to-keep-indonesia-protected-from-polio"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
