@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/New_York",
+  "intro": "Opening a path means understanding what stands in the way: tuition, unreliable experiments, vulnerable software, faint cosmic chemistry, or light that spreads too widely. Five stories about making the route clearer.",
+  "hero": {
+    "path": "assets/2026-12-17/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual winter paper collage of an open campus gate and book, experiment cards, a protected server, starlit gas and concentric light-emitting rings.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual artwork, not documentary imagery or a technical diagram.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · College access",
+      "headline": "A spring scholarship window reopens the route to tuition-free college",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "New York has opened Spring 2027 Excelsior Scholarship applications through January 28, including for eligible SUNY and CUNY students who did not apply in the fall.",
+        "The program covers tuition for qualifying full-time students from households with adjusted gross income of $125,000 or less, with requirements including 30 credits a year and a commitment to live and work in New York after receiving the award.",
+        "The midyear window matters for students whose enrollment plans or circumstances changed after autumn; tuition assistance should still be distinguished from the other costs of attending college."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Spring 2027 application and eligibility",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-16-26-3/excelsior.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research methods",
+      "headline": "An AI experiment needs more than the answer its author hoped for",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "A new Nature Machine Intelligence perspective proposes methodological guidelines for studies that treat language models as research subjects, warning about selective reporting and changing prompts until a desired answer appears.",
+        "The authors recommend treating model choice, configuration and prompts as parts of the experimental design, and basing statistical inference on independent prompts rather than repeated outputs.",
+        "Borrowing practices from behavioral science and statistics could make claims about model behavior easier to reproduce and compare, especially when a striking demonstration might otherwise conceal a fragile result."
+      ],
+      "sources": [
+        {
+          "label": "Nature Machine Intelligence · Reproducible studies of language models",
+          "url": "https://www.nature.com/articles/s42256-026-01355-0"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "PHP’s coordinated security update reaches five supported branches",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "PHP has released security updates 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, moving a December 16 advance warning into an available patch cycle.",
+        "The project says the vulnerabilities affect supported PHP versions and that the highest-severity issues require non-default configurations or uncommon setups.",
+        "For teams maintaining web applications, the practical task is to identify the deployed runtime branch and obtain its corresponding update; the configuration qualification is important context, not a claim that every installation is equally exposed."
+      ],
+      "sources": [
+        {
+          "label": "PHP · December 17 releases and December 16 advisory",
+          "url": "https://www.php.net/archive/2026.php"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Cosmic origins",
+      "headline": "A distant gas reservoir preserves an unusually faint chemical fingerprint",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "A Nature study reports a galaxy’s neutral gas reservoir with a carbon-to-hydrogen ratio about 11,000 times lower than the Sun’s, observed roughly one billion years after the Big Bang.",
+        "The researchers used the Gemini High-resolution Optical Spectrograph to identify absorption signatures in light from bright quasars behind the gas, finding a reservoir four times more chemically pristine than the previous record.",
+        "Carbon and oxygen help collapsing clouds lose heat, so their scarcity offers a way to investigate the conditions associated with the earliest, unusually massive stars without claiming a direct photograph of those stars."
+      ],
+      "sources": [
+        {
+          "label": "Nature · Nearly pristine gas in an early galaxy",
+          "url": "https://www.nature.com/articles/s41586-026-11349-y"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Technology · Optical communications",
+      "headline": "A tiny ultraviolet transmitter brings its own beam control",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "In a new English-language research release, Japan’s NICT describes a deep-ultraviolet micro-LED that transmitted data at up to 2.1 gigabits per second without external lenses on the transmitter side.",
+        "A nanoscale pattern on the device narrowed its emission angle from 117 degrees to 14 degrees, directing more light toward the receiver and producing roughly 4.5 times the data rate of a conventional flat-surface device.",
+        "The work points toward simpler optical wireless hardware, while outdoor and vehicle communications remain prospective applications rather than demonstrated commercial services.",
+        "The underlying paper appeared in November; today’s release makes the experiment and its limits available in English."
+      ],
+      "sources": [
+        {
+          "label": "NICT · Optics-free deep-ultraviolet micro-LED demonstration",
+          "url": "https://www.nict.go.jp/en/press/2026/12/17-1.html"
+        }
+      ],
+      "image": null
+    }
+  ]
+}

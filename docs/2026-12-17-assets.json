@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-17",
+  "generator": "native image_gen",
+  "original": "exec-61d12bae-fa3c-4b39-9ddc-ae13ef2d7543.png",
+  "assets": [
+    {
+      "path": "assets/2026-12-17/hero.webp",
+      "sha256": "1541fa87f4157cbe06e44c3132cec4e3fc25710b563ea7ab809e181dca8a2b76",
+      "bytes": 316674,
+      "width": 1536,
+      "height": 768,
+      "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+    }
+  ]
+}
