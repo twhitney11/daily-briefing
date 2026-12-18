@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "timezone": "America/New_York",
+  "intro": "Connections matter most when they work in practice: a welcoming campus room, a testable scientific idea, a guarded release process, or a machine meeting unfamiliar ground. Five stories about turning promising designs into dependable results.",
+  "hero": {
+    "path": "assets/2026-12-18/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Conceptual paper collage of students at a winter campus table, DNA and research cards, a locked software gate, stylized Mars rotorcraft and a robotic leg touching leaves.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Imagined campus, machines and landscape; not documentary imagery or technical diagrams.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · North Country",
+      "headline": "Campus connection grants move from an invitation to 40 local projects",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "SUNY has awarded grants to 40 campuses for projects intended to reduce student loneliness, moving its earlier funding announcement into specific campus plans.",
+        "SUNY Canton will remake its Underground Lounge as a device-free gathering place with new seating, an air hockey table and monthly commuter events, while Clinton Community College plans recurring meals and conversation activities.",
+        "The awards, worth up to $15,000 per campus, make belonging a practical question of welcoming spaces and schedules; whether those changes reduce loneliness remains to be measured."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Campus awards and local plans",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-17-26/building-community-.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Scientific discovery",
+      "headline": "A catalog of AI biology leads puts the next move in the laboratory",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "Anthropic has released several hundred biological conjectures developed by its scientists and Claude agents searching public genomic and protein data, alongside a grant program offering up to $100 million to investigate them.",
+        "The company distinguishes these computationally supported candidates from experimentally confirmed discoveries, although it reports preliminary laboratory support for four.",
+        "The useful test now is whether independent experiments can turn an abundance of plausible patterns into reproducible findings, including clear results when an idea does not hold up."
+      ],
+      "sources": [
+        {
+          "label": "Anthropic · Claude Conjectures and validation plans",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "A stolen developer token exposes the gap between code review and release",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "1Password’s new root-cause report traces its November incident from a fraudulent coding interview to a stolen GitHub token, then to malicious code deployed in a production backend service.",
+        "The company says account records for some U.S. users were downloaded, but its log review found no evidence that encrypted vault data was accessed; outside validation by CrowdStrike was still ongoing.",
+        "The report identifies release tags and secrets available to unreviewed code as key failures, making the separation between developer access and production publishing a concrete lesson for software teams."
+      ],
+      "sources": [
+        {
+          "label": "1Password · Root cause and remediation",
+          "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Flight engineering",
+      "headline": "Mars helicopters rehearse a landing that begins in midair",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "NASA has completed the first wind-tunnel rotor tests for SkyFall, a mission designed to release three helicopters during descent through the Martian atmosphere.",
+        "Testing at Langley examined high-speed descent, hovering and forward flight in low-pressure conditions, a wider aerodynamic challenge than delivering a helicopter to the surface aboard a lander.",
+        "A second test series is planned for 2027 to refine flight models and autonomous controls, so this is progress toward a new arrival method rather than a completed Mars demonstration."
+      ],
+      "sources": [
+        {
+          "label": "NASA · SkyFall wind-tunnel testing",
+          "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Technology · Soft robotics",
+      "headline": "A robot leg changes its response before a fragile landing turns into a crunch",
+      "news_date": "2026-12-16",
+      "sentences": [
+        "A new Advanced Science study couples soft artificial muscles to adjustable electrical circuits so a robotic leg can change its stiffness and damping in about 0.2 milliseconds.",
+        "In laboratory landing tests, active adjustment reduced peak impact force by 26 percent and absorbed 120 percent more kinetic energy; a potato-chip experiment demonstrated gentler contact with a fragile surface.",
+        "The work offers a route to faster physical adaptation, but the tested one-degree-of-freedom leg is a research platform, not yet a robot proven to walk across unpredictable terrain."
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science · Electrically tunable robotic leg",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79292"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
