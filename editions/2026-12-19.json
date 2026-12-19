@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/New_York",
+  "intro": "Making room for what comes next: families on campus, accountable AI, a second life for cement, and homes that serve their communities. Beyond Earth, ancient light offers a fresh test of how the first stars formed.",
+  "hero": {
+    "path": "assets/2026-12-19/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Paper collage of a parent studying beside a child, an imagined robot with a checklist, concrete becoming building blocks, bright stars and snowy mountain homes.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Imagined people, technology and landscape; not documentary imagery or astronomical data.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Student success",
+      "headline": "A place to study can also make room for a child",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "SUNY has awarded 27 campuses up to $7,000 each to make college more workable for student-parents, funding family-friendly spaces and supplies such as formula and diapers.",
+        "SUNY Potsdam plans a shared study and lounge area where parents can work while supervising children, while SUNY Adirondack will add an accessible lactation pod and an adult learner lounge.",
+        "These modest physical changes address an everyday obstacle to completing a degree: being able to use campus resources while caring for a family."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Student-parent grants and campus plans",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-18-26/student-parents.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Enterprise IT",
+      "headline": "The next AI-agent question is whether the work can be verified",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "In Stanford HAI’s new outlook for 2027, director James Landay argues that serious reliance on AI agents will require clearer proof of who operates them and whether they completed the requested work.",
+        "He also predicts greater attention to the effects of AI adoption on early-career hiring and to the choice between assisting workers and replacing their tasks.",
+        "These are expert forecasts, not measured outcomes for next year, but they offer a practical agenda for organizations moving from impressive demonstrations to accountable everyday use."
+      ],
+      "sources": [
+        {
+          "label": "Stanford HAI · Expert outlook for 2027",
+          "url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Science · Circular construction",
+      "headline": "A minute of electrical heating gives old cement another chance",
+      "news_date": "2026-12-15",
+      "sentences": [
+        "Rice researchers report restoring reactive minerals in hardened cement with 60 seconds of rapid electrical heating, potentially recovering a useful binder from demolition waste.",
+        "The regenerated material produced mortar with strength comparable to commercial Portland cement under the tested conditions, after experiments on cement paste aged for more than a year.",
+        "The team’s projected energy and emissions savings come from modeling, so turning this laboratory result into dependable recycling at construction scale remains the next test."
+      ],
+      "sources": [
+        {
+          "label": "Rice University · Cement regeneration research",
+          "url": "https://news.rice.edu/news/2026/rice-researchers-give-old-cement-second-life-60-seconds"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Cosmic origins",
+      "headline": "A young galaxy’s light strengthens the case for primordial stars",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "New Webb observations of Hebe, seen as it existed 440 million years after the big bang, show strong hydrogen and helium emission without detected oxygen or neon lines.",
+        "NASA reports that researchers tested alternative explanations involving other stellar populations and black holes, finding extremely massive, chemically pristine Population III stars the most plausible fit.",
+        "The evidence helps test ideas about the first stellar generation that seeded later stars with heavier elements, while the identification remains an interpretation of the galaxy’s light."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Hebe’s spectrum and competing explanations",
+          "url": "https://science.nasa.gov/asset/webb/identifying-massive-pristine-stars-in-hebe-nirspec-ifu-spectrum/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Housing",
+      "headline": "More homes do not automatically mean more room for year-round residents",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "Warren County’s housing task force is confronting rising prices despite new construction, according to reporting from North Country Public Radio.",
+        "County data show 383 additional registered short-term rentals since June 2024, while the number of households has risen nearly 9 percent since 2014 even with a relatively steady population.",
+        "The combination matters because smaller households need more homes and tourist rentals serve a different market, leaving officials to consider repairs to older housing alongside new development."
+      ],
+      "sources": [
+        {
+          "label": "NCPR · Warren County housing data",
+          "url": "https://www.northcountrypublicradio.org/news/story/54386/20261218/short-term-rentals-rising-prices-slow-housing-progress-in-warren-co"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
