@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-20",
+  "timezone": "America/New_York",
+  "intro": "Reading beneath the surface: student geologists decode nearby rocks, researchers confront new AI access rules, and local governments follow the cannabis tax trail. A sensor bound for Titan and a New York pricing dispute round out this Sunday’s five stories.",
+  "hero": {
+    "path": "assets/2026-12-20/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Paper collage of imagined fossil teeth under a magnifying glass, a gated circuit tree, a civic ledger, an icy orange moon and two price tags beside a basket.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual fossils, technology and planetary landscape; not documentary imagery or mission hardware.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Field research",
+      "headline": "Tiny fossils turn nearby rocks into an undergraduate research frontier",
+      "news_date": "2026-12-14",
+      "sentences": [
+        "Binghamton undergraduates are using microscopic conodont fossils to reconstruct local geological history through lab research and a new field course led by Earth Sciences faculty member Nick Hogancamp.",
+        "These tooth-like remains help date rock layers, and nearby formations with little published documentation give students opportunities to ask questions that existing reference books cannot answer.",
+        "The work connects hands-on undergraduate discovery with practical skills used to understand water, minerals and other resources beneath the surface."
+      ],
+      "sources": [
+        {
+          "label": "Binghamton University · Microfossils and field learning",
+          "url": "https://www.binghamton.edu/news/story/6651/tiny-teeth-offer-a-window-into-earths-deep-history/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research access",
+      "headline": "Anthropic draws a new boundary around AI that helps build AI",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "Anthropic says its next Opus model will block requests for large-language-model pretraining research, with visible fallback to an earlier model, while ordinary coding and work on other kinds of machine-learning models are not the target.",
+        "The company also describes training changes intended to slow gains in AI research capability, but says its internal research models will not carry these limits.",
+        "For universities and developers, the announcement makes access policy part of research planning: capabilities available inside a lab may differ from those offered to outside researchers, and Anthropic acknowledges that some legitimate work will be caught."
+      ],
+      "sources": [
+        {
+          "label": "Anthropic · Scope, fallback and internal-model distinction",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Cannabis industry",
+      "headline": "Growing cannabis receipts expose a gap in the route to local budgets",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "New York distributed $52.6 million in adult-use cannabis tax revenue to local governments in the first nine months of 2026, up 33.5 percent from the same period last year, according to State Comptroller Thomas DiNapoli.",
+        "His report says tax-filing delays and adjustments can leave the money counties receive out of step with the sales data used to divide it among municipalities hosting dispensaries.",
+        "The county association is calling for distribution authority to be consolidated at the state tax department, a proposed change aimed at making a growing revenue source more predictable and transparent for local budgets."
+      ],
+      "sources": [
+        {
+          "label": "NYS Comptroller · Revenue and distribution findings",
+          "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-report-finds-concerns-local-distribution-adult-use-cannabis-tax-revenue-receipts-continue"
+        },
+        {
+          "label": "NYS Association of Counties · Proposed administrative reform",
+          "url": "https://www.nysac.org/news/posts/counties-call-for-state-to-reform-local-cannabis-tax-revenue-distribution/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Planetary chemistry",
+      "headline": "Dragonfly adds a way to read Titan beneath its landing skids",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "NASA reports that the Dragonfly Gamma-ray and Neutron Spectrometer was integrated into the Titan-bound rotorcraft in late November, adding an elemental-composition instrument after the camera milestone covered here last month.",
+        "Its measurements are intended to help scientists compare landing sites and choose where to perform more detailed chemical analysis; Titan’s extreme cold also lets the gamma-ray sensor use passive cooling instead of a mechanical cryocooler.",
+        "The mission is scheduled to launch in July 2028 and arrive in late 2034, so this is a hardware-preparation milestone toward investigating potentially prebiotic chemistry, not a finding of life."
+      ],
+      "sources": [
+        {
+          "label": "NASA · DraGNS integration and science goals",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Consumer technology",
+      "headline": "A pricing veto leaves the line between discounts and profiling contested",
+      "news_date": "2026-12-19",
+      "sentences": [
+        "Governor Kathy Hochul is vetoing a bill that would prohibit businesses from charging customers different prices based on their personal data, according to NY1’s reporting on her veto message.",
+        "Hochul argues the measure could also restrict legitimate personalized discounts, while Attorney General Letitia James’s office says it will continue pursuing protections against surveillance pricing.",
+        "The dispute matters beyond a checkout total: it asks how much information sellers should be allowed to use about an individual when deciding what that person pays."
+      ],
+      "sources": [
+        {
+          "label": "Spectrum News / NY1 · Veto message and competing positions",
+          "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/19/hochul-vetoing-surveillance-pricing-bill"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
