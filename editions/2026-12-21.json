@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-21",
+  "timezone": "America/New_York",
+  "intro": "What we preserve—and what we can verify—shapes what comes next. Today’s five stories follow North Country archives, human oversight of AI, a cloud-service shutdown, a Mars mission’s final views and the pipes that keep communities running.",
+  "hero": {
+    "path": "assets/2026-12-21/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Paper collage of archival boxes, a hand examining a circuit tree, a locked cloud gateway, an imagined Mars crater and water pipes beneath a snowy town.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Imagined archives, technology and landscapes; not documentary imagery or mission hardware.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Regional history",
+      "headline": "A college’s move gives its history a new home—and a digital future",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "SUNY Plattsburgh’s Feinberg Library is processing books and archives donated by Clinton Community College after its move, with plans to make the collection available online once the work is complete.",
+        "The project joins preparations for Feinberg’s 50th anniversary in spring 2027, including a digital exhibit tracing the library’s changing spaces and services.",
+        "Together, the efforts show why preserving regional history takes more than storing boxes: materials must be organized and described before students, families and distant researchers can find them."
+      ],
+      "sources": [
+        {
+          "label": "SUNY Plattsburgh · Archive processing and anniversary plans",
+          "url": "https://www.plattsburgh.edu/news/news-archive/feinberg-library-special-collections-offers-researchers-repository-of-history%20.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Research oversight",
+      "headline": "Knowing an AI agent is working is different from knowing what it decided",
+      "news_date": "2026-12-18",
+      "sentences": [
+        "An OpenAI study asked 94 of its researchers about decisions made in their recent Codex sessions, exposing a gap between confidence in oversight and knowledge of the work.",
+        "For attempted questions about decisions respondents rated most important, accuracy was 51 percent, compared with a 33 percent random-choice baseline.",
+        "The company cautions that an after-the-fact quiz cannot establish what researchers knew during a session, but the results make a practical case for checking consequential decisions rather than relying on a reassuring sense of supervision."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI · Oversight study, methods and limitations",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Enterprise IT",
+      "headline": "Ivanti’s containment shutdown puts service continuity in the spotlight",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "Ivanti suspended its cloud IT Service Management service to contain a security incident, first reporting the action at 03:22 UTC on December 21.",
+        "Its public incident page still described the suspension at 17:02 UTC, without publicly specifying the cause, data impact or restoration time; additional information was behind a customer login.",
+        "For organizations that depend on the platform, the interruption underscores why incident plans need an alternate way to coordinate support when a management service itself becomes unavailable."
+      ],
+      "sources": [
+        {
+          "label": "Ivanti · Public incident timeline",
+          "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Planetary exploration",
+      "headline": "Odyssey’s final Mars views leave a longer-lived scientific record",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "NASA has released some of the last surface images returned by Mars Odyssey before it entered safe mode in November, following the mission’s December 7 end as its fuel ran low.",
+        "The views include Mount Sharp and Gale Crater, while the spacecraft’s visible and infrared camera spent years helping distinguish rock, sand and dust by how they hold heat.",
+        "The new images close a 25-year mission whose maps of ice and surface composition remain useful when scientists evaluate possible landing sites."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Final images and Odyssey’s scientific legacy",
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Infrastructure",
+      "headline": "Water-system resilience starts with old mains, backup routes and better controls",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "New York’s Environmental Facilities Corporation approved $18 million in combined grants and low-cost financing for water projects in Gouverneur and Plattsburgh as part of a $226 million statewide round.",
+        "Gouverneur’s $9.7 million package supports replacing about 19,000 feet of aging, undersized mains, while Plattsburgh’s $8.3 million covers test wells, a redundant transmission line and filtration-plant control upgrades.",
+        "The approval lets the communities enter funding agreements; it is a financing milestone toward more dependable systems, not confirmation that construction is finished or that the entire amount is grant money."
+      ],
+      "sources": [
+        {
+          "label": "NYS EFC · Approved funding and project scope",
+          "url": "https://efc.ny.gov/news/efc-announces-226-million-help-communities-modernize-water-infrastructure-without"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
