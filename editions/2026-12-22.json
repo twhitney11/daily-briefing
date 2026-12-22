@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-22",
+  "timezone": "America/New_York",
+  "intro": "Capacity grows through careful choices: more places to learn nursing, better ways to test AI, and time to weigh a data center’s demands. Today’s five stories also explore a fuel-saving lunar orbiter and the different springs unfolding within one city.",
+  "hero": {
+    "path": "assets/2026-12-22/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Paper collage of a nursing mannequin and book, a hand arranging geometric shapes, a snowy town beside servers, an imagined lunar satellite, and blooming and bare city trees.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity. Conceptual training, technology and landscapes; not documentary imagery or actual mission hardware.",
+    "rights": "Original conceptual artwork generated with native image_gen for this edition; no third-party image copied."
+  },
+  "stories": [
+    {
+      "category": "SUNY · Nursing education",
+      "headline": "More nursing places require both realistic practice and a route into the classroom",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "SUNY announced $2.2 million for nursing simulation and partnerships, with Clinton and Jefferson community colleges among ten campuses receiving support for training facilities.",
+        "A separate $200,000 SUNY Adirondack partnership will offer college-level science courses to WSWHE BOCES practical-nursing students, helping close a credit gap on the route to a registered-nursing degree.",
+        "The investment pairs equipment with academic pathways: creating more training capacity also means helping prospective students meet the requirements to use it."
+      ],
+      "sources": [
+        {
+          "label": "SUNY · Campus awards and nursing pathways",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-21-26/nursing.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Design and verification",
+      "headline": "Claude’s new visual skills put the test result ahead of the demo",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, emphasizing stronger visual reasoning, coding and design, and making Sonnet 5.6 the default for free users.",
+        "In the company’s circuit-board design exercise, Opus 5.6 passed all checks in three of five attempts, but the boards were simulated and never physically built.",
+        "That distinction matters for anyone using AI to make things: a convincing design demonstration can justify further testing, while real-world reliability still needs independent validation."
+      ],
+      "sources": [
+        {
+          "label": "Anthropic · Release and demonstration methods",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "North Country · Enterprise infrastructure",
+      "headline": "Plattsburgh buys a year to study the physical footprint of computing",
+      "news_date": "2026-12-17",
+      "sentences": [
+        "The Town of Plattsburgh unanimously approved a one-year moratorium on data centers above 2 megawatts after residents raised concerns about electricity and water, according to WCAX reporting carried by WWNY.",
+        "The local threshold is far below the state’s reported 50-megawatt cutoff, reflecting worries that even smaller projects could compete with existing employers for limited power.",
+        "The pause turns a broad technology debate into a local planning question: where can computing facilities fit without exhausting the infrastructure other businesses and residents need?"
+      ],
+      "sources": [
+        {
+          "label": "WCAX / WWNY · Approved moratorium and local concerns",
+          "url": "https://www.wwnytv.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/"
+        },
+        {
+          "label": "NCPR · December 21 regional follow-up",
+          "url": "https://www.northcountrypublicradio.org/news/story/54390/20261221/plattsburgh-data-center-moratorium-horseshoe-lake-ski-adk-selections"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Space · Mission engineering",
+      "headline": "A lunar orbiter turns sunlight and gravity into fuel savings",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "NASA says its Lunar Reconnaissance Orbiter has gone a full year without burning fuel to manage the momentum of its reaction wheels, a task that previously consumed most of its propellant.",
+        "Engineers instead make frequent small changes in orientation so sunlight and lunar gravity help slow the wheels, with nightly simulations fitting those maneuvers around observations and communications.",
+        "The remaining fuel could last until about 2040 under the new approach, although aging hardware may shorten the mission—a reminder that smarter operations can extend an existing spacecraft’s scientific value."
+      ],
+      "sources": [
+        {
+          "label": "NASA · LRO operations, fuel projection and limitations",
+          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Science · Urban ecology",
+      "headline": "Spring can arrive weeks apart on opposite sides of the same city",
+      "news_date": "2026-12-07",
+      "sentences": [
+        "A CU Boulder and CIRES study, newly circulating in science coverage this week, followed 68 crabapple trees at 40 sites over three springs and found flower emergence spread across 23 days.",
+        "The original December 7 report links earlier blooms to warmer, more paved surroundings, while trees in cooler parks developed later; temperatures across the study locations differed by roughly five to seven degrees Fahrenheit.",
+        "For city planners, the findings connect street design to the timing of shade and pollinator resources, while early blooms can also face damage when a spring freeze follows a warm spell."
+      ],
+      "sources": [
+        {
+          "label": "CU Boulder / CIRES · Original study report and observations",
+          "url": "https://cires.colorado.edu/news/hotter-and-cooler-temperatures-around-boulder-determine-when-trees-leaf-and-bloom"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
