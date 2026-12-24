@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-24",
+  "timezone": "America/New_York",
+  "intro": "A radio signal from Voyager carried no science for weeks. A thread of gel carried enough power to run a pacemaker. Today we follow both, with stops at New York’s power grid, an open-source project’s inbox and a royal burial ground.",
+  "hero": {
+    "path": "assets/2026-12-24/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A golden line curves past Voyager’s dish from a desert step pyramid to a snowbound data center beneath power lines.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity.",
+    "rights": "Original conceptual artwork generated for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Space · Voyager 1",
+      "headline": "Voyager 1 sends science home again",
+      "news_date": "2026-12-22",
+      "sentences": [
+        "Voyager 1’s radio signal never went away during its November breakdown, but for weeks it carried no measurements.",
+        "Engineers recovered spacecraft health readings on December 8, then waited until December 17 to switch science transmissions back on.",
+        "On December 19, NASA’s ground antennas finally picked up the first instrument data in more than a month."
+      ],
+      "sources": [
+        {
+          "label": "NASA JPL · The first readings",
+          "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-returns-science-data-to-earth-again/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "New York · Energy",
+      "headline": "New York puts a clock on data centers’ shift to renewable power",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Governor Kathy Hochul signed a law requiring data centers with at least 20 megawatts of capacity to get 70% or more of their energy from renewable sources by 2040.",
+        "The law also ends state sales tax breaks for facilities that size.",
+        "Developers must notify affected communities as soon as they apply to connect to the grid, giving neighbors an early look at proposed projects."
+      ],
+      "sources": [
+        {
+          "label": "Governor’s office · The new law",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Technology · Medical devices",
+      "headline": "A noodle-shaped battery docks with an implant after a swallow",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "In animal tests, a flexible battery just a millimeter thick docked magnetically with an implant after the animal swallowed it.",
+        "Digestive fluids helped the battery generate electricity, enough to run experimental pacemakers in rats.",
+        "A fresh strand could eventually spare patients surgery to replace a depleted battery, but researchers still need to establish safety and effectiveness in people."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · Animal trials",
+          "url": "https://techxplore.com/news/2026-12-swallowing-edible-battery-noodle-day.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Open source",
+      "headline": "What counts as a fix in 85,000 AI bug reports?",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Anthropic says maintainers had addressed more than 21,000 issues by December 15 after its AI scanner sent over 85,000 reports to participating open-source projects.",
+        "That tally mixes potential vulnerabilities with routine bugs and suggestions for making software more secure.",
+        "Maintainers still have to check the proposed patches themselves because the service sends them out without human review."
+      ],
+      "sources": [
+        {
+          "label": "SecurityWeek · The scanner results",
+          "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Archaeology · Egypt",
+      "headline": "A prince who restored ancient monuments gets a dig of his own",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "Egyptian officials have linked an 11-meter burial shaft at Saqqara to Khaemwaset, a son of Ramses II.",
+        "The prince restored monuments his ancestors had built, a pursuit that earned him a reputation as the first Egyptologist.",
+        "Egyptologist Monica Hanna says the shaft lies in his family’s burial grounds and wants to see the team publish its evidence for peer review."
+      ],
+      "sources": [
+        {
+          "label": "Associated Press via Phys.org · The Saqqara finds",
+          "url": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
