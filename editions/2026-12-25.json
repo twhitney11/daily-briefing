@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "timezone": "America/New_York",
+  "intro": "On Christmas Eve, two astronauts returned to the station from a repair job with photographs for the engineers. Back on Earth, a box of pencils tests a teacher’s precision and an ancient sky checks a computer’s work.",
+  "hero": {
+    "path": "assets/2026-12-25/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A spacewalker reaches for a giant red pencil trailing a loop of red line among gold stars above snowy mountains.",
+    "credit": "AI-generated editorial illustration · The Daily Curiosity.",
+    "rights": "Original conceptual artwork generated for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Space · Station repairs",
+      "headline": "A stuck clamp stalls a Christmas Eve spacewalk",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Anil Menon and Joshua Kutryk spent six hours and 20 minutes outside the International Space Station on Christmas Eve, wrestling with a cooling system whose fittings go by the name “quick disconnects.”",
+        "They freed two of the four ammonia lines on a failed pump before a clamp refused to budge.",
+        "Engineers on the ground will use the astronauts’ photos to plan another spacewalk to free the remaining lines so the crew can swap in a spare."
+      ],
+      "sources": [
+        {
+          "label": "NASA · The repair log",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Higher education · Teacher training",
+      "headline": "How many pencils does each child get? Both answers could be right",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "Split three packs of pencils among six children and you might give each child 12 pencils or 36.",
+        "It depends on whether the 24 pencils listed for each pack cover all three colors together or each color separately.",
+        "A Texas A&M team examined 56 two-step problems written by teachers in training and found that vague wording or a missing link between steps can make it hard to tell what a child understands about the math."
+      ],
+      "sources": [
+        {
+          "label": "Texas A&M via Phys.org · The pencil puzzle",
+          "url": "https://phys.org/news/2026-12-hidden-language-barrier-math-word.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Cybersecurity · Singapore",
+      "headline": "A patient survey opens a way into 1.1 million people’s data",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Singapore’s NHG Health says intruders reached its customer relations system through a feedback survey app, exposing personal information for about 1.1 million people.",
+        "A December security check prompted staff to look back through logs, where they found three intrusions in August and September.",
+        "The separate systems holding medical records and financial information escaped exposure, but the survey system itself held national ID numbers and codes for chronic diseases."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · The NHG Health disclosure",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "AI · Ancient history",
+      "headline": "The Babylonian night sky doubles as an AI fact-checker",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Babylonian scribes recorded the positions of the moon and planets alongside river levels and market prices.",
+        "University of Chicago researchers are using a language model to pull observations from the diaries, then checking them against calculations of what someone in Babylon could have seen that night.",
+        "A planet out of place gives the team a trail to follow through the AI’s reading, the translation and even the conversion of ancient dates to our calendar."
+      ],
+      "sources": [
+        {
+          "label": "Phys.org · Reading the astronomical diaries",
+          "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "category": "Wildlife · Vision",
+      "headline": "A cat’s slit pupils may keep the edges of twilight bright",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "A survey of 721 land mammal species found no evidence that ambush hunters were especially likely to have vertical pupils, a surprise given the familiar theory that slits help cats judge pouncing distance.",
+        "In a computer model of a cat’s eye at dusk, a narrowing slit still admitted nearly all the light coming from the sides, while a round pupil lost 11%.",
+        "Whether that extra light helps a living cat spot movement out of the corner of its eye remains an open question."
+      ],
+      "sources": [
+        {
+          "label": "Phys.org · Modeling a cat’s eye",
+          "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html"
+        }
+      ],
+      "image": null
+    }
+  ]
+}
