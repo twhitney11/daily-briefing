@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-26",
+  "timezone": "America/New_York",
+  "intro": "A row of teeth gives away the weight of a long-extinct animal. A thinner layer of asphalt buys a truck a little breathing room. Today’s edition starts with the things you can learn by measuring small distances.",
+  "hero": {
+    "path": "assets/2026-12-26/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A tiny hoofed animal on a fossil ledge looks up at a planet trailing gold toward a red star above snowy peaks.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Paleontology · India",
+      "headline": "How to weigh an extinct mammal by its teeth",
+      "news_date": "2026-12-25",
+      "sentences": [
+        "Fossil jaws from the Indian Himalayas have revealed a new species of hoofed mammal, Lilliputia gujjarorum.",
+        "To estimate its weight, researchers measured the area of its first lower molar and the length of its row of lower molars, then used the relationship between tooth size and weight in living relatives.",
+        "At an estimated 300 to 500 grams, it weighed at most a quarter as much as a Javan mouse-deer, already one of the smallest hoofed mammals alive."
+      ],
+      "sources": [
+        {
+          "label": "Phys.org · The fossil jaws",
+          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-26/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A magnifying glass frames a fossil tooth in ochre rock.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Cybersecurity · Linux",
+      "headline": "A Linux scheduler hid a backdoor for a year",
+      "news_date": "2026-12-25",
+      "sentences": [
+        "During a Debian software audit, Google researchers found a backdoor in the Anacron task scheduler that could give someone with limited access full control of a computer.",
+        "The code entered Debian’s development packages in December 2025 and reached Ubuntu 26.10, while Debian’s stable release, Debian 13, still carried an older, unaffected version.",
+        "That split gives administrators a reason to check which package each machine actually runs, even across closely related Linux distributions."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · The package history",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-26/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A brass padlock with a clock face hangs in front of a server rack.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "New York · Transportation",
+      "headline": "The Thruway found more headroom under three bridges by shaving the road",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "On a stretch of I-90 east of Syracuse, crews removed the asphalt beneath three overpasses and laid down a thinner layer.",
+        "The extra clearance should reduce the risk of tall trucks striking the bridges on a route that carries more than 39,000 motorists a day.",
+        "New York announced completion of the $13.3 million paving project alongside three separate bridge replacements."
+      ],
+      "sources": [
+        {
+          "label": "New York State · The roadwork between exits 34 and 34A",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-announces-completion-four-infrastructure-improvement-projects-totaling-48"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-26/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A yellow box truck travels beneath a concrete highway overpass.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Psychology",
+      "headline": "Which of these three clips feels different?",
+      "news_date": "2026-12-21",
+      "sentences": [
+        "Researchers gave AI models three videos at a time, or written descriptions of them, and asked which one stood out emotionally.",
+        "More than 12 million choices across 2,180 clips produced a map with distinct groups of emotions and gradual shifts in qualities such as pleasantness.",
+        "Both patterns also appeared in human ratings, suggesting that a label and a sliding scale each capture something about how people judge a scene."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · The odd-one-out experiment",
+          "url": "https://techxplore.com/news/2026-12-ai-emotions-groups-captures-subtle.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-26/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A filmstrip curls around smiling and sorrowful theater masks.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Space · Hubble",
+      "headline": "A young star draws in a planet’s escaping atmosphere",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Astronomers expected stellar winds to blow hydrogen away from DS Tucanae A b, a Neptune-sized planet that circles its star every eight days.",
+        "Instead, Hubble saw hydrogen racing toward the star at 60 to 250 miles per second.",
+        "The team’s best explanation is that the star’s magnetic field catches the escaping gas and guides it inward, giving astronomers a new pattern to look for around other young stars."
+      ],
+      "sources": [
+        {
+          "label": "NASA · Following the hydrogen",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-26/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A stream of gold curls from a turquoise planet into a red star.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
