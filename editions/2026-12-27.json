@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-27",
+  "timezone": "America/New_York",
+  "intro": "Hold a glass under the tap and notice what your fingers do as it fills. Today’s first story follows a team that taught a robot the same small trick with a camera and a pair of striped sheets.",
+  "hero": {
+    "path": "assets/2026-12-27/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A robot holds a glass of water reflecting two orange galaxies above a snowy lake.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Robotics · Touch",
+      "headline": "A robot feels the weight of a sticky note",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "University of Michigan engineers gave a robot fingertip a camera and two transparent layers of fine stripes.",
+        "A slight dent in the inflatable pad makes the overlapping stripes ripple in the camera’s view, magnifying a touch as light as the weight of a single sticky note.",
+        "The same sensor helped a gripper squeeze harder as water filled a glass, a tricky adjustment for soft sensors that quickly reach their limit."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · Inside the fingertip",
+          "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-27/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A robotic gripper pinches a yellow sticky note.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "North Country · Food assistance",
+      "headline": "A SNAP reprieve comes after the budgets are in",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "The Farm Bill that cleared Congress includes a two-year delay in shifting more food assistance costs to states.",
+        "Jefferson and St. Lawrence counties had already raised their tax levies above the cap in budgets that anticipated higher costs.",
+        "Assemblyman Scott Gray suggested counties save some of the money now to cushion the blow when the delay expires."
+      ],
+      "sources": [
+        {
+          "label": "North Country Public Radio · The county budgets",
+          "url": "https://www.northcountrypublicradio.org/news/story/54396/20261223/farm-bill-relieves-counties-of-snap-costs-as-thousands-lose-food-stamps-in-the-north-country"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-27/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A grocery bag filled with produce stands against snowy pines.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Cybersecurity · Canada",
+      "headline": "A support desk breach could give impostors a convincing detail",
+      "news_date": "2026-12-27",
+      "sentences": [
+        "Rogers says intruders accessed a support system for internet and TV customers in Ontario, New Brunswick and Newfoundland.",
+        "The exposed records included account numbers alongside names and contact details, though Rogers says passwords and financial information stayed private.",
+        "That makes an account number a poor test of whether a caller really works for the company."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · Rogers’ disclosure",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-27/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A red telephone receiver hangs from a coiled cord.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Evaluation",
+      "headline": "Can a grading tool catch the difference between “some” and “all”?",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Change “some trains stopped” to “all trains stopped” and a summary keeps most of its words while turning a partial stoppage into a shutdown.",
+        "An experimental tool called FOLBench uses a small language model to translate both the reference text and the AI answer into formal logic.",
+        "Software then compares the two, giving reviewers a way to pinpoint changes in meaning, provided the translation gets the original claims right."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · The researcher explains FOLBench",
+          "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-27/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A magnifying glass hovers over two marked pages.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Space · Early galaxies",
+      "headline": "Two galaxies may have burned through their gas in a hurry",
+      "news_date": "2026-12-25",
+      "sentences": [
+        "Astronomers report in a preprint that two dust-shrouded galaxies were forming stars at a furious pace before the universe turned a billion years old.",
+        "The faster of the pair turned the equivalent of about 2,300 suns’ worth of gas into stars each year, compared with less than two for the Milky Way.",
+        "At those rates, without fresh gas, the galaxies would exhaust their supplies in 40 million to 60 million years.",
+        "That could explain how some massive galaxies had already fallen quiet so early in cosmic history."
+      ],
+      "sources": [
+        {
+          "label": "Phys.org · The millimeter observations",
+          "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-27/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A radio telescope points toward glowing galaxies.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
