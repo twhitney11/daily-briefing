@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "timezone": "America/New_York",
+  "intro": "The liquids on either side of a battery membrane can tell you when it starts to fail. The trick is knowing which colors to watch.",
+  "hero": {
+    "path": "assets/2026-12-28/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "Violet and amber vials reflect in a snowy river under an arc of particle tracks.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Energy · Storage",
+      "headline": "A battery gives away a leak by changing color",
+      "news_date": "2026-12-23",
+      "sentences": [
+        "In a vanadium flow battery, a thin membrane keeps two liquids apart while letting charge pass through.",
+        "Researchers held a cell at full charge for ten hours and used less than $10 worth of sensors to watch the liquids change color as vanadium ions crossed the barrier.",
+        "That gave them a way to tell a slow leak from a sudden failure, a distinction that counting charge cycles alone can miss."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · How the test works",
+          "url": "https://techxplore.com/news/2026-12-based-stress-exposes-weak-vanadium.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-28/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Two glass vials hold violet and orange liquids.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Higher education · Publishing",
+      "headline": "Springer Nature takes journals and submission tools offline",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "Springer Nature shut down several platforms after detecting a cyberattack on Christmas Eve.",
+        "The shutdown reached both sides of the publishing process, from readers looking up papers on Nature’s website to authors submitting manuscripts through the publisher’s SNAPP system.",
+        "The publisher said it found no evidence of damage to research records and expected to restore access in stages."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · The affected platforms",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-28/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A padlock rests atop a stack of journals.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Networks · Optical fiber",
+      "headline": "One hollow fiber carries 77.6 trillion bits a second each way",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "A team led by Hong Kong Polytechnic University sent data in both directions at once through a single 142-kilometer hollow-core fiber.",
+        "Each direction carried 77.6 terabits per second, a rate the team also sustained one way over 249 kilometers.",
+        "The researchers paired their own signal monitoring tools with commercial transmission equipment, giving network operators a field test of how the new fiber could fit into existing data center links."
+      ],
+      "sources": [
+        {
+          "label": "Hong Kong Polytechnic University via Tech Xplore · The field trial",
+          "url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-28/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Light streams from the open end of an optical fiber.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Privacy",
+      "headline": "Anthropic ends a device check in Claude Desktop",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "Anthropic disabled an experimental check on some Windows and Mac installations of Claude Desktop after a researcher documented what the app could inspect.",
+        "The list included security software, network settings and counts of keyboard and mouse activity.",
+        "An Anthropic engineer said the test targeted people reselling access and did not read chats.",
+        "IT teams reviewing an AI app have a reason to ask what it learns about the computer itself alongside what it retains from conversations."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · The desktop experiment",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-28/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A fingerprint fills a laptop screen.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Space · Particle physics",
+      "headline": "How could a handful of antihelium nuclei turn up in orbit?",
+      "news_date": "2026-12-24",
+      "sentences": [
+        "Over 15 years, ordinary cosmic collisions should have yielded far less than one antihelium-3 nucleus in the space station’s particle detector.",
+        "The team behind the instrument has tentatively reported about ten.",
+        "A new study proposes that dark matter particles could annihilate in a way that produces antiprotons and antineutrons close enough together to bind.",
+        "That could boost the odds of making antihelium, though the signals themselves still need confirmation."
+      ],
+      "sources": [
+        {
+          "label": "Phys.org · The antimatter puzzle",
+          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-28/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Particle tracks curve past a space station above Earth.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
