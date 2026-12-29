@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-29",
+  "timezone": "America/New_York",
+  "intro": "A glass bead can travel a long way from the workshop where it was made. The scraps buried beside it tell a different story.",
+  "hero": {
+    "path": "assets/2026-12-29/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A star shines through a blue glass bead beside a snowy fjord under a swirl of gold and turquoise.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Archaeology · Norway",
+      "headline": "A second look at Viking beads turns up Roman mosaic glass",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "When archaeologist Birgit Maixner revisited a museum collection from an eighth-century grave in Uthaug, Norway, she spotted a mistake in the catalog.",
+        "Several objects listed as beads were pieces of raw glass, including tiny tiles from Roman mosaics.",
+        "The grave also held a thread of blue glass, the kind craftspeople used to make beads.",
+        "Together they suggest that people in central Norway may have made their own glass beads far north of the known workshops in Denmark and southern Sweden."
+      ],
+      "sources": [
+        {
+          "label": "NTNU via Phys.org · Inside the collection",
+          "url": "https://phys.org/news/2026-12-pregnant-sheep-roman-glass-belt.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-29/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A patterned blue bead sits among colorful glass pieces.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Technology · Wearable sensors",
+      "headline": "Window light is enough to see veins through a hand",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "A team in Japan used a flexible detector to image hand veins with just the near-infrared light coming through a window.",
+        "Leaving tiny gaps in a layer of the sensor reduced electrical noise enough to pick up the faint light passing through tissue.",
+        "The detector also recorded pulse waves, raising the possibility of a wearable monitor that could dispense with its own lamp when daylight is strong enough."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · The detector experiment",
+          "url": "https://techxplore.com/news/2026-12-flexible-sensor-reveals-veins-pulse.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-29/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Light falls on a palm traced with branching veins.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Enterprise IT · Mobile security",
+      "headline": "An iPhone can open a site that Defender says it blocked",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "Microsoft warned administrators that a website can still load on an iPhone running iOS 27 even when Defender for Endpoint records a block.",
+        "The discrepancy can arise when Apple’s Connectivity Assist moves a request from weak Wi-Fi to cellular data.",
+        "For IT teams checking a web filter, that makes the browser result during a network change as important as the entry in the security log."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer · Microsoft’s advisory",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-29/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A cracked shield appears on a smartphone.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Computing",
+      "headline": "Why scan the same faces twice when only the transcript changes?",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "Suppose a research team improves the way it transcribes speech in a video archive.",
+        "Running the whole analysis again could mean paying to identify the same faces in exactly the same frames.",
+        "An open-source Python tool called Metaxy tracks which results depend on the audio and which rely on the pictures, so researchers can rerun just the work affected by the change."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · How Metaxy tracks changes",
+          "url": "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-29/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A filmstrip curls alongside a sound wave.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Space · Astrochemistry",
+      "headline": "Webb may have caught carbon rings vibrating in the Jewel Bug Nebula",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "In cold clouds where stars form, astronomers can pick up radio waves from spinning molecules.",
+        "In the warmer gas around a dying star, that signal gets hard to spot, so researchers looked for infrared light from the molecules’ vibrations instead.",
+        "They found a possible match in Webb observations of the Jewel Bug Nebula for a family of carbon rings carrying a carbon–nitrogen group.",
+        "Confirmation would let astronomers compare the chemistry of those rings at opposite ends of a star’s life."
+      ],
+      "sources": [
+        {
+          "label": "Chapman University via Phys.org · The infrared signature",
+          "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-29/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Linked hexagons float against a glowing nebula.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
