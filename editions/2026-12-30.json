@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-30",
+  "timezone": "America/New_York",
+  "intro": "How do you watch a galaxy change over millions of years? Start with thousands of snapshots and find a way to put them in order.",
+  "hero": {
+    "path": "assets/2026-12-30/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A glowing spiral spills golden dust through a brass hourglass above a snowy forest.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Space · Galaxies",
+      "headline": "Astronomers put 20,000 quasars in order with a clock made of dust",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "A quasar can flare and fade many times before the galaxy around it shows the effects.",
+        "Astronomers arranged more than 20,000 quasars in a possible age sequence using the fraction of the sky that hot dust would cover as seen from each central black hole.",
+        "Assuming the dust gradually clears, galaxies at the end of that sequence were forming stars at about one-sixth the rate of those at the start.",
+        "Even at that slower pace, dust dimmed the young stars less than expected, a clue that energy from the quasar may have swept away or destroyed dust far beyond the black hole."
+      ],
+      "sources": [
+        {
+          "label": "Chinese Academy of Sciences via Phys.org · The dust clock",
+          "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-30/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Twin jets emerge from a bright disk of swirling dust.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "New York · Cannabis",
+      "headline": "Who should do the math on a town’s cannabis tax check?",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "When a dispensary records a sale but fails to pay the tax, its town can still get credit for the sale, cutting into neighboring towns’ shares of the money collected.",
+        "New York Assemblymember Brian Maher has drafted a bill that would move the calculations from counties to the state tax department.",
+        "Outside New York City, counties would still keep a quarter of the local cannabis tax and municipalities with dispensaries would split the rest.",
+        "Maher plans to pursue the proposal in 2027."
+      ],
+      "sources": [
+        {
+          "label": "Marijuana Moment · Maher’s draft",
+          "url": "https://www.marijuanamoment.net/new-york-lawmakers-bill-aims-to-fix-local-marijuana-tax-payments-after-comptroller-warns-of-discrepancies-and-confusion/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-30/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A cannabis leaf rises above stacks of coins.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Enterprise IT · Security",
+      "headline": "PaperCut issues a second round of December fixes for print servers",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "PaperCut has released new fixes for its NG and MF print servers after reports of targeted attacks on systems exposed to the internet.",
+        "Even sites that installed the December 10 update on the 26.x branch need version 26.0.8, while those staying on 25.x need 25.0.15.",
+        "For teams inventorying older print servers, the bigger job is a version upgrade because PaperCut has no fix for 24.x or earlier."
+      ],
+      "sources": [
+        {
+          "label": "PaperCut · December 29 security bulletin",
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-30/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "An office printer produces a page marked with a shield.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Higher education · Law",
+      "headline": "The law school accreditor is back on the federal list during its appeal",
+      "news_date": "2026-12-28",
+      "sentences": [
+        "The Education Department temporarily restored recognition of the American Bar Association’s law school accreditation council while the council appeals the decision to remove it.",
+        "Most law schools could retain accreditation through their parent universities even if the council loses its appeal.",
+        "Veterans have a particular stake in the appeal because experts warn that a loss of federal recognition could jeopardize GI Bill funding for law school."
+      ],
+      "sources": [
+        {
+          "label": "Inside Higher Ed · The temporary reinstatement",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-30/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A graduation cap rests on law books.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Washington",
+      "headline": "Five AI executives are due at the same witness table in February",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "Incoming House Energy and Commerce Committee chair Frank Pallone announced a February 9 hearing with leaders of OpenAI, Meta, Alphabet, Anthropic and xAI.",
+        "One proposal before lawmakers would put advanced models through independent safety audits.",
+        "Hearing from all five companies together gives lawmakers a chance to compare how much access each would give an outside examiner."
+      ],
+      "sources": [
+        {
+          "label": "AFP via Tech Xplore · The hearing and proposals",
+          "url": "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-30/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A hearing room microphone stands in front of the Capitol dome.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
