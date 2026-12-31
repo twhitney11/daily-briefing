@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-31",
+  "timezone": "America/New_York",
+  "intro": "If you’re counting heads at home tonight, take a closer look at the windowsill. A continent-wide wildlife survey turned up a whole food web indoors.",
+  "hero": {
+    "path": "assets/2026-12-31/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A red ladybug on a windowsill above a snowy town celebrating New Year’s Eve.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Ecology · Citizen science",
+      "headline": "A census of indoor wildlife finds more than 2,000 species",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "Volunteers logged more than 23,700 indoor wildlife sightings across the United States and Canada, from ladybugs on winter visits to an alligator in a Florida garage.",
+        "The Never Home Alone project counted more than 2,000 species in homes, schools, offices and other buildings, though more than half appeared just once.",
+        "Spiders accounted for roughly three in ten species, a clue that enough prey lives alongside us to support a wide variety of predators."
+      ],
+      "sources": [
+        {
+          "label": "Associated Press via Phys.org · Never Home Alone",
+          "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-31/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A jumping spider hangs from a silk thread.",
+        "panel": 0,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "AI · Cybersecurity",
+      "headline": "Google says someone copied Gemini code. What about the weights?",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "Google says an intruder copied code for two Gemini 4 models from a cloud testing environment.",
+        "The company reported no signs of tampering or unauthorized access to user, customer or training data.",
+        "Its disclosure left open whether the intruder also took the model weights, the numbers that encode what each system learned during training.",
+        "Someone with only the code could build the same structure but would still need those numbers to reproduce the model’s behavior."
+      ],
+      "sources": [
+        {
+          "label": "AFP via Tech Xplore · Google’s disclosure",
+          "url": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-31/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Two pages of code float above a cloud.",
+        "panel": 1,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Cannabis · Michigan",
+      "headline": "Who checks the numbers on a cannabis label?",
+      "news_date": "2026-12-31",
+      "sentences": [
+        "Michigan Governor Gretchen Whitmer signed a law allowing state regulators to run a laboratory that can check private labs’ cannabis test results.",
+        "A second reading gives investigators a way to spot discrepancies in reported THC potency or check for contamination.",
+        "Private labs will still handle routine testing."
+      ],
+      "sources": [
+        {
+          "label": "Marijuana Moment · Michigan’s new law",
+          "url": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation/"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-31/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A cannabis leaf sits under a microscope.",
+        "panel": 2,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "US · Social media",
+      "headline": "Snapchat’s proposed time limit depends on its rivals",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "Under a settlement with state attorneys general, Snapchat would set a default daily limit of 90 minutes for users under 18.",
+        "If other leading platforms agree to similar terms, that default would fall to an hour.",
+        "Teens could still exchange messages during a separate overnight block that would initially run from midnight to 6 a.m.",
+        "The agreement needs court approval."
+      ],
+      "sources": [
+        {
+          "label": "California attorney general · Settlement terms",
+          "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-31/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "An hourglass glows on a phone screen.",
+        "panel": 3,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    },
+    {
+      "category": "Technology · Batteries",
+      "headline": "Packing a battery like a jar of stones and sand",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "Squeezing more charge-storing powder into a solid-state battery electrode can pinch off the routes lithium ions take through it.",
+        "Researchers in South Korea mixed two sizes of charge-storing particles, about 9 and 4 micrometers across, with much finer grains of solid electrolyte.",
+        "Like sand winding between stones, the electrolyte kept continuous paths open even after compression.",
+        "In lab tests, the material that stores charge accounted for 92% of the electrode’s weight."
+      ],
+      "sources": [
+        {
+          "label": "Tech Xplore · Inside the electrode",
+          "url": "https://techxplore.com/news/2026-12-particle-boosts-solid-state-batteries.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2026-12-31/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Fine gold grains fill gaps between larger teal and orange particles.",
+        "panel": 4,
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen."
+      }
+    }
+  ]
+}
