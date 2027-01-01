@@ -1,0 +1,148 @@
+{
+  "date": "2027-01-01",
+  "timezone": "America/New_York",
+  "intro": "The first light show of January is worth an early alarm. Give it a few days, then look up before sunrise for a trail of asteroid dust.",
+  "hero": {
+    "path": "assets/2027-01-01/hero.webp",
+    "width": 1536,
+    "height": 768,
+    "alt": "A skywatcher in a red scarf watches three meteors over a frozen lake and snowy mountains.",
+    "credit": "AI-generated illustration · The Daily Curiosity.",
+    "rights": "Original conceptual illustration created for this edition with native image_gen."
+  },
+  "stories": [
+    {
+      "category": "Space · Skywatching",
+      "headline": "A sliver of Moon leaves the stage to the Quadrantids",
+      "news_date": "2026-12-31",
+      "sentences": [
+        "For a shot at seeing the year’s first meteor shower, NASA recommends finding a dark spot with a wide view before dawn on Monday, January 4.",
+        "The Quadrantids peak overnight as Earth sweeps through dust left by the asteroid 2003 EH1.",
+        "Even a grain can light up as it races into the atmosphere, and this year a thin crescent Moon will leave enough darkness to catch some of the fainter flashes."
+      ],
+      "sources": [
+        {
+          "label": "NASA · January skywatching guide",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+        }
+      ],
+      "image": {
+        "path": "assets/2027-01-01/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A meteor streaks over pine trees.",
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen.",
+        "panel": 0
+      }
+    },
+    {
+      "category": "New York · Work",
+      "headline": "One North Country wage floor rises while the other holds steady",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "The minimum wage for home care aides in the North Country rises to $19 an hour today, even as New York’s standard minimum stays at $16 across the region.",
+        "A dip in statewide employment triggered a provision that paused the usual inflation adjustment for the general rate.",
+        "Home care follows a separate inflation rule, and today’s increase brings aides to the statutory cap of $3 above the regional minimum."
+      ],
+      "sources": [
+        {
+          "label": "New York Department of Labor · Regional rates and home care exception",
+          "url": "https://dol.ny.gov/minimum-wage"
+        },
+        {
+          "label": "ABC7 New York · Employment trigger",
+          "url": "https://abc7ny.com/story/ny-minimum-wage-frozen-nj-ct-workers-get-raises/20204793/"
+        }
+      ],
+      "image": {
+        "path": "assets/2027-01-01/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A glowing heart in the window of a snowbound cottage.",
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen.",
+        "panel": 1
+      }
+    },
+    {
+      "category": "Cybersecurity · Public services",
+      "headline": "Virginia calls in the National Guard for cyber defense",
+      "news_date": "2026-12-31",
+      "sentences": [
+        "Virginia Governor Abigail Spanberger declared a state of emergency Thursday after a series of cyberattacks on state agencies.",
+        "Her order activates National Guard members for cybersecurity work and allows emergency purchases.",
+        "Agencies must now coordinate threats and incidents through Virginia’s Cyber Center, giving responders a place to spot connections between attacks that might look isolated to individual departments."
+      ],
+      "sources": [
+        {
+          "label": "Governor of Virginia · Executive Order 27 announcement",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2027-01-01/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A shield guards a bank of servers.",
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen.",
+        "panel": 2
+      }
+    },
+    {
+      "category": "University research · Materials",
+      "headline": "A laser rewrites the connections inside a liquid crystal",
+      "news_date": "2026-12-29",
+      "sentences": [
+        "Imagine keeping the dots on a page fixed while redrawing the lines between them.",
+        "A team including Hiroshima University researchers used a focused laser to reconnect threadlike defects inside a liquid crystal in seconds.",
+        "Under a microscope, the team could read the fixed surface pattern and the changing network separately, a step toward storing two layers of information in the same space."
+      ],
+      "sources": [
+        {
+          "label": "Hiroshima University via Tech Xplore · Rewritable defects",
+          "url": "https://techxplore.com/news/2026-12-rewritable-defects-unconventional-storage-liquid.html"
+        }
+      ],
+      "image": {
+        "path": "assets/2027-01-01/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "A laser touches a web of threads connecting fixed points.",
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen.",
+        "panel": 3
+      }
+    },
+    {
+      "category": "Culture · Libraries",
+      "headline": "The Good Earth opens to a new generation of adapters",
+      "news_date": "2026-12-30",
+      "sentences": [
+        "Pearl S. Buck’s 1931 novel The Good Earth enters the U.S. public domain today, along with thousands of other works from that year.",
+        "The Library of Congress plans to make a digitized copy of the novel available in its collections.",
+        "A campus theater group can now turn the original story of a farming family in rural China into a play without seeking permission from the book’s former copyright holder."
+      ],
+      "sources": [
+        {
+          "label": "U.S. Copyright Office · The class of 1931",
+          "url": "https://blogs.loc.gov/copyright/2026/12/lifecycle-of-copyright-1931-works-in-the-public-domain/"
+        },
+        {
+          "label": "Duke Law · Public Domain Day",
+          "url": "https://cspd.law.duke.edu/"
+        }
+      ],
+      "image": {
+        "path": "assets/2027-01-01/stories.webp",
+        "width": 1800,
+        "height": 720,
+        "alt": "Wheat stalks rise from the pages of an open book.",
+        "credit": "AI-generated illustration · The Daily Curiosity.",
+        "rights": "Original conceptual illustration created for this edition with native image_gen.",
+        "panel": 4
+      }
+    }
+  ]
+}
